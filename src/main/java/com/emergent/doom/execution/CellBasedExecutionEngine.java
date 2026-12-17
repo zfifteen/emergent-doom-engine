@@ -106,7 +106,7 @@ public class CellBasedExecutionEngine {
      *   <li>BUBBLE: Left and right adjacent neighbors</li>
      *   <li>INSERTION: All cells to the left (prefix view)</li>
      *   <li>SELECTION: Cell at ideal position</li>
-     *   <li>FIBONACCI: Fibonacci-distance neighbors (for future implementation)</li>
+     *   <li>FIBONACCI: Fibonacci-distance neighbors in both directions</li>
      * </ul>
      *
      * @param cell the cell whose neighborhood to build
@@ -155,14 +155,19 @@ public class CellBasedExecutionEngine {
                 break;
                 
             case FIBONACCI:
-                // For now, use BUBBLE visibility (can be extended later)
-                if (position > 0) {
-                    visibleNeighbors.add(cells.get(position - 1));
-                    positions.add(position - 1);
-                }
-                if (position < cells.size() - 1) {
-                    visibleNeighbors.add(cells.get(position + 1));
-                    positions.add(position + 1);
+                // FIBONACCI sees neighbors at Fibonacci distances in both directions
+                // (docs/algotypes/fibonacci_jump_sort_spec.md Section 1.3)
+                for (int distance : com.emergent.doom.cell.FibonacciSequence.distancesBelow(cells.size())) {
+                    int leftPos = position - distance;
+                    if (leftPos >= 0) {
+                        visibleNeighbors.add(cells.get(leftPos));
+                        positions.add(leftPos);
+                    }
+                    int rightPos = position + distance;
+                    if (rightPos < cells.size()) {
+                        visibleNeighbors.add(cells.get(rightPos));
+                        positions.add(rightPos);
+                    }
                 }
                 break;
         }
