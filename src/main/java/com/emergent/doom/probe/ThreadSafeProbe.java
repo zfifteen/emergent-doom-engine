@@ -44,7 +44,8 @@ public class ThreadSafeProbe<T extends Cell<T>> extends Probe<T> {
                 int isFrozen = 0;  // Status not available from cell
                 types.add(new Object[]{groupId, algotypeLabel, cell, isFrozen});
             }
-            concurrentSnapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount));
+            concurrentSnapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount,
+                    getCompareAndSwapCount()));
         }
     }
 

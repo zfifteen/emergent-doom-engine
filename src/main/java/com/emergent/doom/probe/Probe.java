@@ -61,7 +61,8 @@ public class Probe<T extends Cell<T>> {
                 int isFrozen = 0;  // Status not available from cell
                 types.add(new Object[]{groupId, algotypeLabel, cell, isFrozen});
             }
-            snapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount));
+            snapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount,
+                    compareAndSwapCount.get()));
         }
     }
 
@@ -183,6 +184,21 @@ public class Probe<T extends Cell<T>> {
 
     public void recordCompareAndSwap() {
         compareAndSwapCount.incrementAndGet();
+    }
+
+    /**
+     * Record multiple comparisons at once. Engines that evaluate a batch of
+     * comparisons per step (e.g. one full sweep) use this so the cumulative
+     * count captured in each snapshot is the true number of comparisons
+     * performed, not an estimate.
+     *
+     * @param count number of comparisons to add (non-negative)
+     */
+    public void recordComparisons(int count) {
+        if (count < 0) {
+            throw new IllegalArgumentException("comparison count cannot be negative: " + count);
+        }
+        compareAndSwapCount.addAndGet(count);
     }
 
     public void countFrozenSwapAttempt() {

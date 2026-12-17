@@ -27,17 +27,32 @@ public class StepSnapshot<T extends Cell<T>> {
     private final List<Comparable<?>> values;
     private final List<Object[]> types;
     private final int swapCount;
+    private final int cumulativeComparisons;
     private final long timestamp;
 
     /**
      * Create snapshot with extracted values and types (primary constructor).
+     *
+     * @param cumulativeComparisons total comparisons recorded by the probe up to
+     *        this snapshot, or -1 if comparison counting was not recorded
      */
-    public StepSnapshot(int stepNumber, List<Comparable<?>> values, List<Object[]> types, int swapCount) {
+    public StepSnapshot(int stepNumber, List<Comparable<?>> values, List<Object[]> types,
+                        int swapCount, int cumulativeComparisons) {
         this.stepNumber = stepNumber;
         this.values = Collections.unmodifiableList(new ArrayList<>(values));
         this.types = Collections.unmodifiableList(new ArrayList<>(types));
         this.swapCount = swapCount;
+        this.cumulativeComparisons = cumulativeComparisons;
         this.timestamp = System.nanoTime();
+    }
+
+    /**
+     * Create snapshot without a recorded comparison count.
+     * The snapshot's cumulative comparisons are marked as not recorded (-1);
+     * consumers must not fabricate a value for it.
+     */
+    public StepSnapshot(int stepNumber, List<Comparable<?>> values, List<Object[]> types, int swapCount) {
+        this(stepNumber, values, types, swapCount, -1);
     }
 
     /**
@@ -61,6 +76,7 @@ public class StepSnapshot<T extends Cell<T>> {
         this.values = Collections.unmodifiableList(vals);
         this.types = Collections.unmodifiableList(tys);
         this.swapCount = swapCount;
+        this.cumulativeComparisons = -1;
         this.timestamp = System.nanoTime();
     }
 
@@ -100,6 +116,16 @@ public class StepSnapshot<T extends Cell<T>> {
 
     public int getSwapCount() {
         return swapCount;
+    }
+
+    /**
+     * Total comparisons recorded by the probe up to this snapshot.
+     *
+     * @return the recorded cumulative comparison count, or -1 if comparison
+     *         counting was not recorded for this snapshot
+     */
+    public int getCumulativeComparisons() {
+        return cumulativeComparisons;
     }
 
     public long getTimestamp() {

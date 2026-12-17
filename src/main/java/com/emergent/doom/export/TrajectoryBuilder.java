@@ -78,9 +78,7 @@ public class TrajectoryBuilder {
         MonotonicityError<T> monotonicityErrorMetric = new MonotonicityError<>();
         AlgotypeAggregationIndex<T> aggregationMetric = new AlgotypeAggregationIndex<>();
         
-        // Track cumulative comparisons (initially just use compareAndSwapCount from probe)
-        int cumulativeComparisons = 0;
-        
+
         for (StepSnapshot<T> snapshot : snapshots) {
             int stepNumber = snapshot.getStepNumber();
             
@@ -97,24 +95,15 @@ public class TrajectoryBuilder {
             // Get cumulative swaps from snapshot
             int cumulativeSwaps = snapshot.getSwapCount();
             
-            // WARNING: Comparison count is a ROUGH HEURISTIC and likely inaccurate
-            // 
-            // Formula: cumulativeSwaps + (stepNumber + 1) * arraySize
-            // 
-            // This assumes arraySize comparisons per step plus accumulated swaps,
-            // which does NOT match real sorting behavior. For example:
-            // - Bubble sort does O(n) comparisons per pass, decreasing as sorting progresses
-            // - Selection sort does exactly O(n²) comparisons regardless of swaps
-            // - The formula treats swaps and comparisons as independent, which is incorrect
-            // 
-            // The actual comparison count depends on:
-            // 1. The specific sorting algorithm implementation
-            // 2. The current state of the array (partially sorted vs random)
-            // 3. The termination condition (e.g., no swaps in a pass)
-            // 
-            // TODO: Enhance Probe to track actual comparison counts per snapshot.
-            // Until then, treat this value as an order-of-magnitude estimate only.
-            cumulativeComparisons = cumulativeSwaps + (stepNumber + 1) * arraySize;
+            // Cumulative comparisons are the counts actually recorded by the
+            // probe (Probe.recordCompareAndSwap / Probe.recordComparisons),
+            // captured into each snapshot at record time. Snapshots recorded
+            // without counting carry -1 (not recorded) and contribute 0 here:
+            // the exported value is exactly the number of comparisons the
+            // experiment recorded, never an estimate. Experiments that do not
+            // record comparisons export 0 and must not be cited for
+            // comparison-based efficiency claims.
+            int cumulativeComparisons = Math.max(0, snapshot.getCumulativeComparisons());
             
             steps.add(new ExperimentTrajectory.TrajectoryStep(
                 stepNumber,
