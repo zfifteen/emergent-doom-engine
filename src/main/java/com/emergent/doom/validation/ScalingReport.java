@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import org.apache.commons.math3.stat.regression.SimpleRegression;
+
 
 /**
  * Aggregated analysis report for scaling validation experiments.
@@ -67,16 +67,28 @@ public class ScalingReport {
             successByArraySize.get(arraySize).add(result.isFoundFactor());
         }
         
-        // Perform linear regression: steps = B * arraySize + intercept
-        SimpleRegression regression = new SimpleRegression();
+        // Perform linear regression: steps = B * arraySize + intercept.
+        // Ordinary least squares computed directly (issue #185 removed the
+        // Commons Math SimpleRegression dependency); formulas are the
+        // standard ones and were verified against Commons Math 3.6.1.
+        List<double[]> points = new ArrayList<>();
         for (Map.Entry<Integer, List<Integer>> entry : stepsByArraySize.entrySet()) {
             int arraySize = entry.getKey();
             double meanSteps = entry.getValue().stream().mapToInt(Integer::intValue).average().orElse(0);
-            regression.addData(arraySize, meanSteps);
+            points.add(new double[]{arraySize, meanSteps});
         }
-        
-        this.bCoefficient = regression.getSlope();
-        this.rSquared = regression.getRSquare();
+        double meanX = points.stream().mapToDouble(p -> p[0]).average().orElse(0);
+        double meanY = points.stream().mapToDouble(p -> p[1]).average().orElse(0);
+        double sxy = 0.0, sxx = 0.0, syy = 0.0;
+        for (double[] p : points) {
+            double dx = p[0] - meanX;
+            double dy = p[1] - meanY;
+            sxy += dx * dy;
+            sxx += dx * dx;
+            syy += dy * dy;
+        }
+        this.bCoefficient = sxx > 0 ? sxy / sxx : 0.0;
+        this.rSquared = (sxx > 0 && syy > 0) ? (sxy * sxy) / (sxx * syy) : 0.0;
         
         // Compute Z-normalization (simplified version)
         // Z measures how much step variation exists relative to what we'd expect if scaling with array size
