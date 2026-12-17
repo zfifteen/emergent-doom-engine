@@ -314,6 +314,16 @@ proposals_with_value.sort(key=lambda x: x[2], reverse=True)
 
 **Conclusion:** Fibonacci Jump Sort is significantly more efficient than all canonical algotypes with very large effect sizes.
 
+> **Caution (added 2026-12-17, issue #183):** the figures above come from
+> the original spec model and were never produced by this engine (until
+> PR #187, the engine's FIBONACCI case silently ran bubble behavior).
+> Several values cannot be trial-level statistics of swap counts: the
+> standard deviations (±5 on means of ~600) are an order of magnitude
+> smaller than the variation random permutations produce, and Selection's
+> SD of exactly 0.0 marks its column as a deterministic metric rather
+> than a measured swap count. The Cohen's d values inherit those SDs.
+> See §5.4 for the engine reproduction before citing any number here.
+
 ### 5.3 Robustness Analysis
 
 **Performance degradation with 2 frozen cells:**
@@ -323,6 +333,54 @@ proposals_with_value.sort(key=lambda x: x[2], reverse=True)
 - Bubble: +8.0% (least robust)
 
 **Interpretation:** Fibonacci shows moderate robustness to substrate perturbations, contradicting initial hypothesis that low delayed gratification correlates with poor error tolerance.
+
+> **Note (2026-12-17):** this ranking measures swap-count increase only.
+> By completion, the engine ranking inverts: see §5.4 and the frozen-cell
+> sweep (issue #181), where Selection completes 0% of trials with frozen
+> cells present.
+
+### 5.4 Engine Reproduction (2026-12-17, issue #183)
+
+The protocol of §5.1 was rerun on the Java engine
+(`CellBasedExecutionEngine`, sequential execution; harness and raw data in
+`docs/findings/fibonacci-validation-001/`), with n = 100 paired trials at
+N = 50 instead of 10. Seeds, frozen positions, and factory configuration
+match the frozen-cell sweep (issue #181).
+
+**Total swaps, mean ± SD (completion in parentheses):**
+
+| Condition | Bubble | Fibonacci | Insertion | Selection |
+|-----------|--------|-----------|-----------|-----------|
+| 0 frozen | 608.5 ± 60.4 (100/100) | **568.7 ± 54.2** (100/100) | 608.5 ± 60.4 (100/100) | 394.3 ± 44.3 (100/100) |
+| 2 frozen (movable) | 586.6 ± 67.5 (55/100) | **570.7 ± 54.2** (100/100) | 123.4 ± 144.7 (0/100) | 365.6 ± 41.1 (0/100) |
+
+**Fibonacci vs Bubble, 0 frozen (paired, n = 100):** mean difference
+−39.8 swaps (−6.5%), t = −24.8, p < 0.001, Cohen's dz = 2.48,
+pooled d = 0.69.
+
+**Reconciliation with §5.2:**
+
+- The Bubble mean reproduces (608.5 vs 606.6). The Fibonacci advantage is
+  real but smaller in the sequential engine: −6.5% of swaps, not −22.5%.
+  The spec model's larger gap is consistent with its parallel synchronous
+  updating, which this engine does not implement.
+- The original SDs (±5) are not trial-level SDs of swap counts; the
+  engine's are ±44 to ±67. Effect sizes computed from the original SDs
+  (d = 25.50 / 26.12 / 219.27) are artifacts and should not be cited.
+- Selection's original line (1224.0 ± 0.0) cannot be a swap count from
+  this engine, which measures 394.3 ± 44.3. A standard deviation of
+  exactly zero across random permutations indicates a deterministic
+  quantity (a comparison count or a fixed schedule), not measured swaps.
+- In this engine, Bubble and Insertion totals are identical on every
+  trial: both only ever swap adjacent inverted pairs, so each pays
+  exactly the initial inversion count. Swap totals here measure
+  swap-distance geometry — an algotype that swaps at a distance resolves
+  several inversions per swap — and should not be read as a general
+  efficiency ordering. By swaps alone, Selection is "best" at 0 frozen
+  and never finishes with 2 movable frozen cells.
+- Robustness (§5.3) inverts under a completion metric: with 2 movable
+  frozen cells, Fibonacci completes 100% of trials, Bubble 55%,
+  Insertion 0%, Selection 0% (see also issue #181).
 
 ---
 

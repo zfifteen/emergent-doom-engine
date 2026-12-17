@@ -1,0 +1,801 @@
+algotype,frozen,trial,seed,swaps,sorted
+BUBBLE: Local adjacent bidirectional value-based sorting,0,0,20000,606,true
+INSERTION: Prefix left view with conservative left-only swaps,0,0,20000,606,true
+SELECTION: Ideal target position chasing with incremental convergence,0,0,20000,460,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,0,20000,564,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,1,20001,560,true
+INSERTION: Prefix left view with conservative left-only swaps,0,1,20001,560,true
+SELECTION: Ideal target position chasing with incremental convergence,0,1,20001,388,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,1,20001,520,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,2,20002,696,true
+INSERTION: Prefix left view with conservative left-only swaps,0,2,20002,696,true
+SELECTION: Ideal target position chasing with incremental convergence,0,2,20002,438,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,2,20002,652,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,3,20003,622,true
+INSERTION: Prefix left view with conservative left-only swaps,0,3,20003,622,true
+SELECTION: Ideal target position chasing with incremental convergence,0,3,20003,438,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,3,20003,566,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,4,20004,615,true
+INSERTION: Prefix left view with conservative left-only swaps,0,4,20004,615,true
+SELECTION: Ideal target position chasing with incremental convergence,0,4,20004,477,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,4,20004,555,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,5,20005,588,true
+INSERTION: Prefix left view with conservative left-only swaps,0,5,20005,588,true
+SELECTION: Ideal target position chasing with incremental convergence,0,5,20005,418,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,5,20005,542,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,6,20006,700,true
+INSERTION: Prefix left view with conservative left-only swaps,0,6,20006,700,true
+SELECTION: Ideal target position chasing with incremental convergence,0,6,20006,402,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,6,20006,672,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,7,20007,557,true
+INSERTION: Prefix left view with conservative left-only swaps,0,7,20007,557,true
+SELECTION: Ideal target position chasing with incremental convergence,0,7,20007,335,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,7,20007,517,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,8,20008,554,true
+INSERTION: Prefix left view with conservative left-only swaps,0,8,20008,554,true
+SELECTION: Ideal target position chasing with incremental convergence,0,8,20008,376,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,8,20008,512,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,9,20009,559,true
+INSERTION: Prefix left view with conservative left-only swaps,0,9,20009,559,true
+SELECTION: Ideal target position chasing with incremental convergence,0,9,20009,341,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,9,20009,525,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,10,20010,581,true
+INSERTION: Prefix left view with conservative left-only swaps,0,10,20010,581,true
+SELECTION: Ideal target position chasing with incremental convergence,0,10,20010,379,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,10,20010,567,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,11,20011,671,true
+INSERTION: Prefix left view with conservative left-only swaps,0,11,20011,671,true
+SELECTION: Ideal target position chasing with incremental convergence,0,11,20011,381,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,11,20011,621,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,12,20012,600,true
+INSERTION: Prefix left view with conservative left-only swaps,0,12,20012,600,true
+SELECTION: Ideal target position chasing with incremental convergence,0,12,20012,386,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,12,20012,582,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,13,20013,666,true
+INSERTION: Prefix left view with conservative left-only swaps,0,13,20013,666,true
+SELECTION: Ideal target position chasing with incremental convergence,0,13,20013,428,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,13,20013,620,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,14,20014,650,true
+INSERTION: Prefix left view with conservative left-only swaps,0,14,20014,650,true
+SELECTION: Ideal target position chasing with incremental convergence,0,14,20014,384,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,14,20014,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,15,20015,526,true
+INSERTION: Prefix left view with conservative left-only swaps,0,15,20015,526,true
+SELECTION: Ideal target position chasing with incremental convergence,0,15,20015,342,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,15,20015,492,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,16,20016,516,true
+INSERTION: Prefix left view with conservative left-only swaps,0,16,20016,516,true
+SELECTION: Ideal target position chasing with incremental convergence,0,16,20016,370,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,16,20016,466,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,17,20017,544,true
+INSERTION: Prefix left view with conservative left-only swaps,0,17,20017,544,true
+SELECTION: Ideal target position chasing with incremental convergence,0,17,20017,366,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,17,20017,516,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,18,20018,540,true
+INSERTION: Prefix left view with conservative left-only swaps,0,18,20018,540,true
+SELECTION: Ideal target position chasing with incremental convergence,0,18,20018,350,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,18,20018,514,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,19,20019,645,true
+INSERTION: Prefix left view with conservative left-only swaps,0,19,20019,645,true
+SELECTION: Ideal target position chasing with incremental convergence,0,19,20019,421,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,19,20019,613,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,20,20020,633,true
+INSERTION: Prefix left view with conservative left-only swaps,0,20,20020,633,true
+SELECTION: Ideal target position chasing with incremental convergence,0,20,20020,399,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,20,20020,579,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,21,20021,550,true
+INSERTION: Prefix left view with conservative left-only swaps,0,21,20021,550,true
+SELECTION: Ideal target position chasing with incremental convergence,0,21,20021,354,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,21,20021,508,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,22,20022,539,true
+INSERTION: Prefix left view with conservative left-only swaps,0,22,20022,539,true
+SELECTION: Ideal target position chasing with incremental convergence,0,22,20022,375,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,22,20022,503,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,23,20023,591,true
+INSERTION: Prefix left view with conservative left-only swaps,0,23,20023,591,true
+SELECTION: Ideal target position chasing with incremental convergence,0,23,20023,361,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,23,20023,573,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,24,20024,602,true
+INSERTION: Prefix left view with conservative left-only swaps,0,24,20024,602,true
+SELECTION: Ideal target position chasing with incremental convergence,0,24,20024,404,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,24,20024,568,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,25,20025,601,true
+INSERTION: Prefix left view with conservative left-only swaps,0,25,20025,601,true
+SELECTION: Ideal target position chasing with incremental convergence,0,25,20025,335,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,25,20025,577,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,26,20026,539,true
+INSERTION: Prefix left view with conservative left-only swaps,0,26,20026,539,true
+SELECTION: Ideal target position chasing with incremental convergence,0,26,20026,341,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,26,20026,515,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,27,20027,603,true
+INSERTION: Prefix left view with conservative left-only swaps,0,27,20027,603,true
+SELECTION: Ideal target position chasing with incremental convergence,0,27,20027,429,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,27,20027,577,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,28,20028,726,true
+INSERTION: Prefix left view with conservative left-only swaps,0,28,20028,726,true
+SELECTION: Ideal target position chasing with incremental convergence,0,28,20028,472,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,28,20028,646,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,29,20029,595,true
+INSERTION: Prefix left view with conservative left-only swaps,0,29,20029,595,true
+SELECTION: Ideal target position chasing with incremental convergence,0,29,20029,399,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,29,20029,573,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,30,20030,569,true
+INSERTION: Prefix left view with conservative left-only swaps,0,30,20030,569,true
+SELECTION: Ideal target position chasing with incremental convergence,0,30,20030,389,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,30,20030,519,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,31,20031,648,true
+INSERTION: Prefix left view with conservative left-only swaps,0,31,20031,648,true
+SELECTION: Ideal target position chasing with incremental convergence,0,31,20031,478,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,31,20031,598,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,32,20032,602,true
+INSERTION: Prefix left view with conservative left-only swaps,0,32,20032,602,true
+SELECTION: Ideal target position chasing with incremental convergence,0,32,20032,426,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,32,20032,550,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,33,20033,637,true
+INSERTION: Prefix left view with conservative left-only swaps,0,33,20033,637,true
+SELECTION: Ideal target position chasing with incremental convergence,0,33,20033,489,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,33,20033,567,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,34,20034,655,true
+INSERTION: Prefix left view with conservative left-only swaps,0,34,20034,655,true
+SELECTION: Ideal target position chasing with incremental convergence,0,34,20034,395,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,34,20034,615,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,35,20035,655,true
+INSERTION: Prefix left view with conservative left-only swaps,0,35,20035,655,true
+SELECTION: Ideal target position chasing with incremental convergence,0,35,20035,473,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,35,20035,609,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,36,20036,577,true
+INSERTION: Prefix left view with conservative left-only swaps,0,36,20036,577,true
+SELECTION: Ideal target position chasing with incremental convergence,0,36,20036,429,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,36,20036,537,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,37,20037,658,true
+INSERTION: Prefix left view with conservative left-only swaps,0,37,20037,658,true
+SELECTION: Ideal target position chasing with incremental convergence,0,37,20037,374,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,37,20037,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,38,20038,635,true
+INSERTION: Prefix left view with conservative left-only swaps,0,38,20038,635,true
+SELECTION: Ideal target position chasing with incremental convergence,0,38,20038,391,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,38,20038,585,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,39,20039,557,true
+INSERTION: Prefix left view with conservative left-only swaps,0,39,20039,557,true
+SELECTION: Ideal target position chasing with incremental convergence,0,39,20039,447,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,39,20039,527,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,40,20040,564,true
+INSERTION: Prefix left view with conservative left-only swaps,0,40,20040,564,true
+SELECTION: Ideal target position chasing with incremental convergence,0,40,20040,344,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,40,20040,534,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,41,20041,536,true
+INSERTION: Prefix left view with conservative left-only swaps,0,41,20041,536,true
+SELECTION: Ideal target position chasing with incremental convergence,0,41,20041,332,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,41,20041,510,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,42,20042,667,true
+INSERTION: Prefix left view with conservative left-only swaps,0,42,20042,667,true
+SELECTION: Ideal target position chasing with incremental convergence,0,42,20042,425,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,42,20042,633,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,43,20043,586,true
+INSERTION: Prefix left view with conservative left-only swaps,0,43,20043,586,true
+SELECTION: Ideal target position chasing with incremental convergence,0,43,20043,364,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,43,20043,556,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,44,20044,682,true
+INSERTION: Prefix left view with conservative left-only swaps,0,44,20044,682,true
+SELECTION: Ideal target position chasing with incremental convergence,0,44,20044,434,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,44,20044,622,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,45,20045,702,true
+INSERTION: Prefix left view with conservative left-only swaps,0,45,20045,702,true
+SELECTION: Ideal target position chasing with incremental convergence,0,45,20045,438,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,45,20045,654,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,46,20046,543,true
+INSERTION: Prefix left view with conservative left-only swaps,0,46,20046,543,true
+SELECTION: Ideal target position chasing with incremental convergence,0,46,20046,345,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,46,20046,511,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,47,20047,655,true
+INSERTION: Prefix left view with conservative left-only swaps,0,47,20047,655,true
+SELECTION: Ideal target position chasing with incremental convergence,0,47,20047,461,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,47,20047,583,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,48,20048,661,true
+INSERTION: Prefix left view with conservative left-only swaps,0,48,20048,661,true
+SELECTION: Ideal target position chasing with incremental convergence,0,48,20048,445,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,48,20048,603,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,49,20049,489,true
+INSERTION: Prefix left view with conservative left-only swaps,0,49,20049,489,true
+SELECTION: Ideal target position chasing with incremental convergence,0,49,20049,341,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,49,20049,445,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,50,20050,627,true
+INSERTION: Prefix left view with conservative left-only swaps,0,50,20050,627,true
+SELECTION: Ideal target position chasing with incremental convergence,0,50,20050,363,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,50,20050,585,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,51,20051,691,true
+INSERTION: Prefix left view with conservative left-only swaps,0,51,20051,691,true
+SELECTION: Ideal target position chasing with incremental convergence,0,51,20051,417,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,51,20051,643,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,52,20052,565,true
+INSERTION: Prefix left view with conservative left-only swaps,0,52,20052,565,true
+SELECTION: Ideal target position chasing with incremental convergence,0,52,20052,299,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,52,20052,543,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,53,20053,577,true
+INSERTION: Prefix left view with conservative left-only swaps,0,53,20053,577,true
+SELECTION: Ideal target position chasing with incremental convergence,0,53,20053,355,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,53,20053,549,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,54,20054,641,true
+INSERTION: Prefix left view with conservative left-only swaps,0,54,20054,641,true
+SELECTION: Ideal target position chasing with incremental convergence,0,54,20054,337,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,54,20054,607,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,55,20055,630,true
+INSERTION: Prefix left view with conservative left-only swaps,0,55,20055,630,true
+SELECTION: Ideal target position chasing with incremental convergence,0,55,20055,402,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,55,20055,592,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,56,20056,466,true
+INSERTION: Prefix left view with conservative left-only swaps,0,56,20056,466,true
+SELECTION: Ideal target position chasing with incremental convergence,0,56,20056,324,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,56,20056,446,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,57,20057,615,true
+INSERTION: Prefix left view with conservative left-only swaps,0,57,20057,615,true
+SELECTION: Ideal target position chasing with incremental convergence,0,57,20057,375,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,57,20057,581,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,58,20058,659,true
+INSERTION: Prefix left view with conservative left-only swaps,0,58,20058,659,true
+SELECTION: Ideal target position chasing with incremental convergence,0,58,20058,415,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,58,20058,613,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,59,20059,556,true
+INSERTION: Prefix left view with conservative left-only swaps,0,59,20059,556,true
+SELECTION: Ideal target position chasing with incremental convergence,0,59,20059,394,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,59,20059,520,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,60,20060,659,true
+INSERTION: Prefix left view with conservative left-only swaps,0,60,20060,659,true
+SELECTION: Ideal target position chasing with incremental convergence,0,60,20060,409,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,60,20060,631,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,61,20061,654,true
+INSERTION: Prefix left view with conservative left-only swaps,0,61,20061,654,true
+SELECTION: Ideal target position chasing with incremental convergence,0,61,20061,394,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,61,20061,616,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,62,20062,621,true
+INSERTION: Prefix left view with conservative left-only swaps,0,62,20062,621,true
+SELECTION: Ideal target position chasing with incremental convergence,0,62,20062,337,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,62,20062,577,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,63,20063,436,true
+INSERTION: Prefix left view with conservative left-only swaps,0,63,20063,436,true
+SELECTION: Ideal target position chasing with incremental convergence,0,63,20063,280,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,63,20063,408,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,64,20064,636,true
+INSERTION: Prefix left view with conservative left-only swaps,0,64,20064,636,true
+SELECTION: Ideal target position chasing with incremental convergence,0,64,20064,420,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,64,20064,580,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,65,20065,700,true
+INSERTION: Prefix left view with conservative left-only swaps,0,65,20065,700,true
+SELECTION: Ideal target position chasing with incremental convergence,0,65,20065,390,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,65,20065,648,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,66,20066,550,true
+INSERTION: Prefix left view with conservative left-only swaps,0,66,20066,550,true
+SELECTION: Ideal target position chasing with incremental convergence,0,66,20066,422,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,66,20066,524,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,67,20067,592,true
+INSERTION: Prefix left view with conservative left-only swaps,0,67,20067,592,true
+SELECTION: Ideal target position chasing with incremental convergence,0,67,20067,410,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,67,20067,530,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,68,20068,541,true
+INSERTION: Prefix left view with conservative left-only swaps,0,68,20068,541,true
+SELECTION: Ideal target position chasing with incremental convergence,0,68,20068,347,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,68,20068,507,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,69,20069,506,true
+INSERTION: Prefix left view with conservative left-only swaps,0,69,20069,506,true
+SELECTION: Ideal target position chasing with incremental convergence,0,69,20069,328,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,69,20069,492,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,70,20070,574,true
+INSERTION: Prefix left view with conservative left-only swaps,0,70,20070,574,true
+SELECTION: Ideal target position chasing with incremental convergence,0,70,20070,346,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,70,20070,544,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,71,20071,661,true
+INSERTION: Prefix left view with conservative left-only swaps,0,71,20071,661,true
+SELECTION: Ideal target position chasing with incremental convergence,0,71,20071,411,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,71,20071,623,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,72,20072,572,true
+INSERTION: Prefix left view with conservative left-only swaps,0,72,20072,572,true
+SELECTION: Ideal target position chasing with incremental convergence,0,72,20072,362,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,72,20072,544,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,73,20073,624,true
+INSERTION: Prefix left view with conservative left-only swaps,0,73,20073,624,true
+SELECTION: Ideal target position chasing with incremental convergence,0,73,20073,406,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,73,20073,594,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,74,20074,602,true
+INSERTION: Prefix left view with conservative left-only swaps,0,74,20074,602,true
+SELECTION: Ideal target position chasing with incremental convergence,0,74,20074,394,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,74,20074,534,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,75,20075,606,true
+INSERTION: Prefix left view with conservative left-only swaps,0,75,20075,606,true
+SELECTION: Ideal target position chasing with incremental convergence,0,75,20075,400,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,75,20075,564,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,76,20076,554,true
+INSERTION: Prefix left view with conservative left-only swaps,0,76,20076,554,true
+SELECTION: Ideal target position chasing with incremental convergence,0,76,20076,402,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,76,20076,530,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,77,20077,658,true
+INSERTION: Prefix left view with conservative left-only swaps,0,77,20077,658,true
+SELECTION: Ideal target position chasing with incremental convergence,0,77,20077,452,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,77,20077,612,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,78,20078,597,true
+INSERTION: Prefix left view with conservative left-only swaps,0,78,20078,597,true
+SELECTION: Ideal target position chasing with incremental convergence,0,78,20078,383,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,78,20078,545,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,79,20079,558,true
+INSERTION: Prefix left view with conservative left-only swaps,0,79,20079,558,true
+SELECTION: Ideal target position chasing with incremental convergence,0,79,20079,328,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,79,20079,544,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,80,20080,719,true
+INSERTION: Prefix left view with conservative left-only swaps,0,80,20080,719,true
+SELECTION: Ideal target position chasing with incremental convergence,0,80,20080,441,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,80,20080,675,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,81,20081,610,true
+INSERTION: Prefix left view with conservative left-only swaps,0,81,20081,610,true
+SELECTION: Ideal target position chasing with incremental convergence,0,81,20081,418,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,81,20081,576,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,82,20082,534,true
+INSERTION: Prefix left view with conservative left-only swaps,0,82,20082,534,true
+SELECTION: Ideal target position chasing with incremental convergence,0,82,20082,356,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,82,20082,518,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,83,20083,603,true
+INSERTION: Prefix left view with conservative left-only swaps,0,83,20083,603,true
+SELECTION: Ideal target position chasing with incremental convergence,0,83,20083,377,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,83,20083,563,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,84,20084,766,true
+INSERTION: Prefix left view with conservative left-only swaps,0,84,20084,766,true
+SELECTION: Ideal target position chasing with incremental convergence,0,84,20084,390,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,84,20084,708,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,85,20085,626,true
+INSERTION: Prefix left view with conservative left-only swaps,0,85,20085,626,true
+SELECTION: Ideal target position chasing with incremental convergence,0,85,20085,404,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,85,20085,566,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,86,20086,579,true
+INSERTION: Prefix left view with conservative left-only swaps,0,86,20086,579,true
+SELECTION: Ideal target position chasing with incremental convergence,0,86,20086,339,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,86,20086,567,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,87,20087,665,true
+INSERTION: Prefix left view with conservative left-only swaps,0,87,20087,665,true
+SELECTION: Ideal target position chasing with incremental convergence,0,87,20087,433,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,87,20087,631,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,88,20088,669,true
+INSERTION: Prefix left view with conservative left-only swaps,0,88,20088,669,true
+SELECTION: Ideal target position chasing with incremental convergence,0,88,20088,453,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,88,20088,621,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,89,20089,624,true
+INSERTION: Prefix left view with conservative left-only swaps,0,89,20089,624,true
+SELECTION: Ideal target position chasing with incremental convergence,0,89,20089,466,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,89,20089,546,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,90,20090,598,true
+INSERTION: Prefix left view with conservative left-only swaps,0,90,20090,598,true
+SELECTION: Ideal target position chasing with incremental convergence,0,90,20090,436,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,90,20090,572,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,91,20091,713,true
+INSERTION: Prefix left view with conservative left-only swaps,0,91,20091,713,true
+SELECTION: Ideal target position chasing with incremental convergence,0,91,20091,425,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,91,20091,665,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,92,20092,628,true
+INSERTION: Prefix left view with conservative left-only swaps,0,92,20092,628,true
+SELECTION: Ideal target position chasing with incremental convergence,0,92,20092,384,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,92,20092,594,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,93,20093,654,true
+INSERTION: Prefix left view with conservative left-only swaps,0,93,20093,654,true
+SELECTION: Ideal target position chasing with incremental convergence,0,93,20093,390,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,93,20093,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,94,20094,611,true
+INSERTION: Prefix left view with conservative left-only swaps,0,94,20094,611,true
+SELECTION: Ideal target position chasing with incremental convergence,0,94,20094,409,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,94,20094,581,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,95,20095,682,true
+INSERTION: Prefix left view with conservative left-only swaps,0,95,20095,682,true
+SELECTION: Ideal target position chasing with incremental convergence,0,95,20095,472,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,95,20095,664,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,96,20096,562,true
+INSERTION: Prefix left view with conservative left-only swaps,0,96,20096,562,true
+SELECTION: Ideal target position chasing with incremental convergence,0,96,20096,370,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,96,20096,536,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,97,20097,589,true
+INSERTION: Prefix left view with conservative left-only swaps,0,97,20097,589,true
+SELECTION: Ideal target position chasing with incremental convergence,0,97,20097,365,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,97,20097,559,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,98,20098,516,true
+INSERTION: Prefix left view with conservative left-only swaps,0,98,20098,516,true
+SELECTION: Ideal target position chasing with incremental convergence,0,98,20098,352,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,98,20098,476,true
+BUBBLE: Local adjacent bidirectional value-based sorting,0,99,20099,720,true
+INSERTION: Prefix left view with conservative left-only swaps,0,99,20099,720,true
+SELECTION: Ideal target position chasing with incremental convergence,0,99,20099,480,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,0,99,20099,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,0,20000,606,true
+INSERTION: Prefix left view with conservative left-only swaps,2,0,20000,45,false
+SELECTION: Ideal target position chasing with incremental convergence,2,0,20000,422,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,0,20000,564,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,1,20001,560,true
+INSERTION: Prefix left view with conservative left-only swaps,2,1,20001,487,false
+SELECTION: Ideal target position chasing with incremental convergence,2,1,20001,369,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,1,20001,524,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,2,20002,603,false
+INSERTION: Prefix left view with conservative left-only swaps,2,2,20002,42,false
+SELECTION: Ideal target position chasing with incremental convergence,2,2,20002,419,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,2,20002,652,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,3,20003,622,true
+INSERTION: Prefix left view with conservative left-only swaps,2,3,20003,151,false
+SELECTION: Ideal target position chasing with incremental convergence,2,3,20003,402,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,3,20003,564,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,4,20004,612,false
+INSERTION: Prefix left view with conservative left-only swaps,2,4,20004,111,false
+SELECTION: Ideal target position chasing with incremental convergence,2,4,20004,451,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,4,20004,561,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,5,20005,565,false
+INSERTION: Prefix left view with conservative left-only swaps,2,5,20005,124,false
+SELECTION: Ideal target position chasing with incremental convergence,2,5,20005,401,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,5,20005,542,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,6,20006,688,false
+INSERTION: Prefix left view with conservative left-only swaps,2,6,20006,0,false
+SELECTION: Ideal target position chasing with incremental convergence,2,6,20006,379,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,6,20006,672,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,7,20007,557,true
+INSERTION: Prefix left view with conservative left-only swaps,2,7,20007,183,false
+SELECTION: Ideal target position chasing with incremental convergence,2,7,20007,306,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,7,20007,517,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,8,20008,505,false
+INSERTION: Prefix left view with conservative left-only swaps,2,8,20008,45,false
+SELECTION: Ideal target position chasing with incremental convergence,2,8,20008,348,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,8,20008,508,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,9,20009,544,false
+INSERTION: Prefix left view with conservative left-only swaps,2,9,20009,1,false
+SELECTION: Ideal target position chasing with incremental convergence,2,9,20009,342,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,9,20009,529,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,10,20010,578,false
+INSERTION: Prefix left view with conservative left-only swaps,2,10,20010,41,false
+SELECTION: Ideal target position chasing with incremental convergence,2,10,20010,314,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,10,20010,567,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,11,20011,671,true
+INSERTION: Prefix left view with conservative left-only swaps,2,11,20011,654,false
+SELECTION: Ideal target position chasing with incremental convergence,2,11,20011,376,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,11,20011,609,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,12,20012,600,true
+INSERTION: Prefix left view with conservative left-only swaps,2,12,20012,395,false
+SELECTION: Ideal target position chasing with incremental convergence,2,12,20012,326,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,12,20012,582,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,13,20013,423,false
+INSERTION: Prefix left view with conservative left-only swaps,2,13,20013,17,false
+SELECTION: Ideal target position chasing with incremental convergence,2,13,20013,412,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,13,20013,618,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,14,20014,493,false
+INSERTION: Prefix left view with conservative left-only swaps,2,14,20014,11,false
+SELECTION: Ideal target position chasing with incremental convergence,2,14,20014,363,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,14,20014,600,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,15,20015,526,true
+INSERTION: Prefix left view with conservative left-only swaps,2,15,20015,148,false
+SELECTION: Ideal target position chasing with incremental convergence,2,15,20015,336,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,15,20015,494,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,16,20016,516,true
+INSERTION: Prefix left view with conservative left-only swaps,2,16,20016,214,false
+SELECTION: Ideal target position chasing with incremental convergence,2,16,20016,333,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,16,20016,466,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,17,20017,538,false
+INSERTION: Prefix left view with conservative left-only swaps,2,17,20017,124,false
+SELECTION: Ideal target position chasing with incremental convergence,2,17,20017,329,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,17,20017,524,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,18,20018,540,true
+INSERTION: Prefix left view with conservative left-only swaps,2,18,20018,157,false
+SELECTION: Ideal target position chasing with incremental convergence,2,18,20018,332,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,18,20018,514,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,19,20019,598,false
+INSERTION: Prefix left view with conservative left-only swaps,2,19,20019,1,false
+SELECTION: Ideal target position chasing with incremental convergence,2,19,20019,388,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,19,20019,609,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,20,20020,633,true
+INSERTION: Prefix left view with conservative left-only swaps,2,20,20020,546,false
+SELECTION: Ideal target position chasing with incremental convergence,2,20,20020,390,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,20,20020,579,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,21,20021,544,false
+INSERTION: Prefix left view with conservative left-only swaps,2,21,20021,16,false
+SELECTION: Ideal target position chasing with incremental convergence,2,21,20021,313,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,21,20021,518,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,22,20022,539,true
+INSERTION: Prefix left view with conservative left-only swaps,2,22,20022,12,false
+SELECTION: Ideal target position chasing with incremental convergence,2,22,20022,334,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,22,20022,509,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,23,20023,591,true
+INSERTION: Prefix left view with conservative left-only swaps,2,23,20023,32,false
+SELECTION: Ideal target position chasing with incremental convergence,2,23,20023,333,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,23,20023,565,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,24,20024,602,true
+INSERTION: Prefix left view with conservative left-only swaps,2,24,20024,337,false
+SELECTION: Ideal target position chasing with incremental convergence,2,24,20024,376,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,24,20024,572,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,25,20025,601,true
+INSERTION: Prefix left view with conservative left-only swaps,2,25,20025,0,false
+SELECTION: Ideal target position chasing with incremental convergence,2,25,20025,323,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,25,20025,583,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,26,20026,505,false
+INSERTION: Prefix left view with conservative left-only swaps,2,26,20026,69,false
+SELECTION: Ideal target position chasing with incremental convergence,2,26,20026,302,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,26,20026,515,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,27,20027,583,false
+INSERTION: Prefix left view with conservative left-only swaps,2,27,20027,174,false
+SELECTION: Ideal target position chasing with incremental convergence,2,27,20027,375,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,27,20027,579,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,28,20028,726,true
+INSERTION: Prefix left view with conservative left-only swaps,2,28,20028,3,false
+SELECTION: Ideal target position chasing with incremental convergence,2,28,20028,434,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,28,20028,672,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,29,20029,595,true
+INSERTION: Prefix left view with conservative left-only swaps,2,29,20029,7,false
+SELECTION: Ideal target position chasing with incremental convergence,2,29,20029,368,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,29,20029,549,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,30,20030,569,true
+INSERTION: Prefix left view with conservative left-only swaps,2,30,20030,95,false
+SELECTION: Ideal target position chasing with incremental convergence,2,30,20030,364,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,30,20030,521,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,31,20031,648,true
+INSERTION: Prefix left view with conservative left-only swaps,2,31,20031,34,false
+SELECTION: Ideal target position chasing with incremental convergence,2,31,20031,420,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,31,20031,600,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,32,20032,602,true
+INSERTION: Prefix left view with conservative left-only swaps,2,32,20032,495,false
+SELECTION: Ideal target position chasing with incremental convergence,2,32,20032,406,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,32,20032,558,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,33,20033,632,false
+INSERTION: Prefix left view with conservative left-only swaps,2,33,20033,520,false
+SELECTION: Ideal target position chasing with incremental convergence,2,33,20033,415,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,33,20033,567,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,34,20034,653,false
+INSERTION: Prefix left view with conservative left-only swaps,2,34,20034,40,false
+SELECTION: Ideal target position chasing with incremental convergence,2,34,20034,350,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,34,20034,621,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,35,20035,650,false
+INSERTION: Prefix left view with conservative left-only swaps,2,35,20035,84,false
+SELECTION: Ideal target position chasing with incremental convergence,2,35,20035,451,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,35,20035,613,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,36,20036,577,true
+INSERTION: Prefix left view with conservative left-only swaps,2,36,20036,12,false
+SELECTION: Ideal target position chasing with incremental convergence,2,36,20036,406,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,36,20036,537,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,37,20037,658,true
+INSERTION: Prefix left view with conservative left-only swaps,2,37,20037,513,false
+SELECTION: Ideal target position chasing with incremental convergence,2,37,20037,354,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,37,20037,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,38,20038,635,true
+INSERTION: Prefix left view with conservative left-only swaps,2,38,20038,114,false
+SELECTION: Ideal target position chasing with incremental convergence,2,38,20038,381,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,38,20038,587,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,39,20039,557,true
+INSERTION: Prefix left view with conservative left-only swaps,2,39,20039,470,false
+SELECTION: Ideal target position chasing with incremental convergence,2,39,20039,425,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,39,20039,527,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,40,20040,564,true
+INSERTION: Prefix left view with conservative left-only swaps,2,40,20040,29,false
+SELECTION: Ideal target position chasing with incremental convergence,2,40,20040,313,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,40,20040,534,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,41,20041,462,false
+INSERTION: Prefix left view with conservative left-only swaps,2,41,20041,176,false
+SELECTION: Ideal target position chasing with incremental convergence,2,41,20041,322,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,41,20041,508,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,42,20042,611,false
+INSERTION: Prefix left view with conservative left-only swaps,2,42,20042,8,false
+SELECTION: Ideal target position chasing with incremental convergence,2,42,20042,394,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,42,20042,611,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,43,20043,586,true
+INSERTION: Prefix left view with conservative left-only swaps,2,43,20043,27,false
+SELECTION: Ideal target position chasing with incremental convergence,2,43,20043,355,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,43,20043,560,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,44,20044,682,true
+INSERTION: Prefix left view with conservative left-only swaps,2,44,20044,332,false
+SELECTION: Ideal target position chasing with incremental convergence,2,44,20044,377,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,44,20044,624,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,45,20045,702,true
+INSERTION: Prefix left view with conservative left-only swaps,2,45,20045,226,false
+SELECTION: Ideal target position chasing with incremental convergence,2,45,20045,421,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,45,20045,662,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,46,20046,543,true
+INSERTION: Prefix left view with conservative left-only swaps,2,46,20046,197,false
+SELECTION: Ideal target position chasing with incremental convergence,2,46,20046,331,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,46,20046,513,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,47,20047,612,false
+INSERTION: Prefix left view with conservative left-only swaps,2,47,20047,78,false
+SELECTION: Ideal target position chasing with incremental convergence,2,47,20047,418,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,47,20047,575,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,48,20048,661,true
+INSERTION: Prefix left view with conservative left-only swaps,2,48,20048,14,false
+SELECTION: Ideal target position chasing with incremental convergence,2,48,20048,406,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,48,20048,619,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,49,20049,489,true
+INSERTION: Prefix left view with conservative left-only swaps,2,49,20049,245,false
+SELECTION: Ideal target position chasing with incremental convergence,2,49,20049,311,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,49,20049,457,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,50,20050,588,false
+INSERTION: Prefix left view with conservative left-only swaps,2,50,20050,10,false
+SELECTION: Ideal target position chasing with incremental convergence,2,50,20050,359,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,50,20050,595,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,51,20051,574,false
+INSERTION: Prefix left view with conservative left-only swaps,2,51,20051,91,false
+SELECTION: Ideal target position chasing with incremental convergence,2,51,20051,382,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,51,20051,629,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,52,20052,423,false
+INSERTION: Prefix left view with conservative left-only swaps,2,52,20052,101,false
+SELECTION: Ideal target position chasing with incremental convergence,2,52,20052,311,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,52,20052,545,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,53,20053,516,false
+INSERTION: Prefix left view with conservative left-only swaps,2,53,20053,0,false
+SELECTION: Ideal target position chasing with incremental convergence,2,53,20053,318,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,53,20053,549,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,54,20054,620,false
+INSERTION: Prefix left view with conservative left-only swaps,2,54,20054,17,false
+SELECTION: Ideal target position chasing with incremental convergence,2,54,20054,310,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,54,20054,617,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,55,20055,585,false
+INSERTION: Prefix left view with conservative left-only swaps,2,55,20055,13,false
+SELECTION: Ideal target position chasing with incremental convergence,2,55,20055,369,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,55,20055,584,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,56,20056,466,true
+INSERTION: Prefix left view with conservative left-only swaps,2,56,20056,254,false
+SELECTION: Ideal target position chasing with incremental convergence,2,56,20056,306,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,56,20056,446,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,57,20057,615,true
+INSERTION: Prefix left view with conservative left-only swaps,2,57,20057,20,false
+SELECTION: Ideal target position chasing with incremental convergence,2,57,20057,335,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,57,20057,583,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,58,20058,642,false
+INSERTION: Prefix left view with conservative left-only swaps,2,58,20058,1,false
+SELECTION: Ideal target position chasing with incremental convergence,2,58,20058,359,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,58,20058,621,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,59,20059,556,true
+INSERTION: Prefix left view with conservative left-only swaps,2,59,20059,99,false
+SELECTION: Ideal target position chasing with incremental convergence,2,59,20059,359,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,59,20059,518,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,60,20060,503,false
+INSERTION: Prefix left view with conservative left-only swaps,2,60,20060,14,false
+SELECTION: Ideal target position chasing with incremental convergence,2,60,20060,420,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,60,20060,619,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,61,20061,654,true
+INSERTION: Prefix left view with conservative left-only swaps,2,61,20061,3,false
+SELECTION: Ideal target position chasing with incremental convergence,2,61,20061,352,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,61,20061,614,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,62,20062,621,true
+INSERTION: Prefix left view with conservative left-only swaps,2,62,20062,31,false
+SELECTION: Ideal target position chasing with incremental convergence,2,62,20062,303,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,62,20062,577,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,63,20063,390,false
+INSERTION: Prefix left view with conservative left-only swaps,2,63,20063,194,false
+SELECTION: Ideal target position chasing with incremental convergence,2,63,20063,289,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,63,20063,416,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,64,20064,636,true
+INSERTION: Prefix left view with conservative left-only swaps,2,64,20064,168,false
+SELECTION: Ideal target position chasing with incremental convergence,2,64,20064,398,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,64,20064,580,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,65,20065,673,false
+INSERTION: Prefix left view with conservative left-only swaps,2,65,20065,8,false
+SELECTION: Ideal target position chasing with incremental convergence,2,65,20065,363,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,65,20065,644,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,66,20066,550,true
+INSERTION: Prefix left view with conservative left-only swaps,2,66,20066,96,false
+SELECTION: Ideal target position chasing with incremental convergence,2,66,20066,390,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,66,20066,524,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,67,20067,592,true
+INSERTION: Prefix left view with conservative left-only swaps,2,67,20067,6,false
+SELECTION: Ideal target position chasing with incremental convergence,2,67,20067,391,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,67,20067,546,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,68,20068,541,true
+INSERTION: Prefix left view with conservative left-only swaps,2,68,20068,150,false
+SELECTION: Ideal target position chasing with incremental convergence,2,68,20068,332,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,68,20068,503,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,69,20069,506,true
+INSERTION: Prefix left view with conservative left-only swaps,2,69,20069,152,false
+SELECTION: Ideal target position chasing with incremental convergence,2,69,20069,302,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,69,20069,488,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,70,20070,574,true
+INSERTION: Prefix left view with conservative left-only swaps,2,70,20070,232,false
+SELECTION: Ideal target position chasing with incremental convergence,2,70,20070,311,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,70,20070,544,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,71,20071,646,false
+INSERTION: Prefix left view with conservative left-only swaps,2,71,20071,5,false
+SELECTION: Ideal target position chasing with incremental convergence,2,71,20071,375,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,71,20071,623,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,72,20072,547,false
+INSERTION: Prefix left view with conservative left-only swaps,2,72,20072,30,false
+SELECTION: Ideal target position chasing with incremental convergence,2,72,20072,318,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,72,20072,542,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,73,20073,624,true
+INSERTION: Prefix left view with conservative left-only swaps,2,73,20073,0,false
+SELECTION: Ideal target position chasing with incremental convergence,2,73,20073,380,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,73,20073,588,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,74,20074,592,false
+INSERTION: Prefix left view with conservative left-only swaps,2,74,20074,3,false
+SELECTION: Ideal target position chasing with incremental convergence,2,74,20074,372,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,74,20074,574,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,75,20075,564,false
+INSERTION: Prefix left view with conservative left-only swaps,2,75,20075,56,false
+SELECTION: Ideal target position chasing with incremental convergence,2,75,20075,351,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,75,20075,580,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,76,20076,554,true
+INSERTION: Prefix left view with conservative left-only swaps,2,76,20076,8,false
+SELECTION: Ideal target position chasing with incremental convergence,2,76,20076,338,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,76,20076,522,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,77,20077,639,false
+INSERTION: Prefix left view with conservative left-only swaps,2,77,20077,166,false
+SELECTION: Ideal target position chasing with incremental convergence,2,77,20077,397,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,77,20077,622,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,78,20078,597,true
+INSERTION: Prefix left view with conservative left-only swaps,2,78,20078,142,false
+SELECTION: Ideal target position chasing with incremental convergence,2,78,20078,354,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,78,20078,545,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,79,20079,552,false
+INSERTION: Prefix left view with conservative left-only swaps,2,79,20079,52,false
+SELECTION: Ideal target position chasing with incremental convergence,2,79,20079,310,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,79,20079,542,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,80,20080,719,true
+INSERTION: Prefix left view with conservative left-only swaps,2,80,20080,9,false
+SELECTION: Ideal target position chasing with incremental convergence,2,80,20080,417,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,80,20080,685,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,81,20081,577,false
+INSERTION: Prefix left view with conservative left-only swaps,2,81,20081,109,false
+SELECTION: Ideal target position chasing with incremental convergence,2,81,20081,391,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,81,20081,576,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,82,20082,534,true
+INSERTION: Prefix left view with conservative left-only swaps,2,82,20082,32,false
+SELECTION: Ideal target position chasing with incremental convergence,2,82,20082,318,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,82,20082,518,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,83,20083,511,false
+INSERTION: Prefix left view with conservative left-only swaps,2,83,20083,8,false
+SELECTION: Ideal target position chasing with incremental convergence,2,83,20083,386,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,83,20083,579,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,84,20084,718,false
+INSERTION: Prefix left view with conservative left-only swaps,2,84,20084,143,false
+SELECTION: Ideal target position chasing with incremental convergence,2,84,20084,378,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,84,20084,710,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,85,20085,620,false
+INSERTION: Prefix left view with conservative left-only swaps,2,85,20085,87,false
+SELECTION: Ideal target position chasing with incremental convergence,2,85,20085,384,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,85,20085,572,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,86,20086,579,true
+INSERTION: Prefix left view with conservative left-only swaps,2,86,20086,181,false
+SELECTION: Ideal target position chasing with incremental convergence,2,86,20086,303,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,86,20086,565,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,87,20087,665,true
+INSERTION: Prefix left view with conservative left-only swaps,2,87,20087,48,false
+SELECTION: Ideal target position chasing with incremental convergence,2,87,20087,359,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,87,20087,631,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,88,20088,669,true
+INSERTION: Prefix left view with conservative left-only swaps,2,88,20088,60,false
+SELECTION: Ideal target position chasing with incremental convergence,2,88,20088,447,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,88,20088,629,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,89,20089,624,true
+INSERTION: Prefix left view with conservative left-only swaps,2,89,20089,322,false
+SELECTION: Ideal target position chasing with incremental convergence,2,89,20089,408,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,89,20089,546,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,90,20090,592,false
+INSERTION: Prefix left view with conservative left-only swaps,2,90,20090,0,false
+SELECTION: Ideal target position chasing with incremental convergence,2,90,20090,377,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,90,20090,582,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,91,20091,709,false
+INSERTION: Prefix left view with conservative left-only swaps,2,91,20091,257,false
+SELECTION: Ideal target position chasing with incremental convergence,2,91,20091,395,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,91,20091,669,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,92,20092,565,false
+INSERTION: Prefix left view with conservative left-only swaps,2,92,20092,273,false
+SELECTION: Ideal target position chasing with incremental convergence,2,92,20092,330,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,92,20092,600,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,93,20093,641,false
+INSERTION: Prefix left view with conservative left-only swaps,2,93,20093,174,false
+SELECTION: Ideal target position chasing with incremental convergence,2,93,20093,373,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,93,20093,608,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,94,20094,611,true
+INSERTION: Prefix left view with conservative left-only swaps,2,94,20094,47,false
+SELECTION: Ideal target position chasing with incremental convergence,2,94,20094,392,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,94,20094,581,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,95,20095,442,false
+INSERTION: Prefix left view with conservative left-only swaps,2,95,20095,191,false
+SELECTION: Ideal target position chasing with incremental convergence,2,95,20095,449,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,95,20095,664,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,96,20096,562,true
+INSERTION: Prefix left view with conservative left-only swaps,2,96,20096,25,false
+SELECTION: Ideal target position chasing with incremental convergence,2,96,20096,341,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,96,20096,550,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,97,20097,589,true
+INSERTION: Prefix left view with conservative left-only swaps,2,97,20097,228,false
+SELECTION: Ideal target position chasing with incremental convergence,2,97,20097,374,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,97,20097,559,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,98,20098,516,true
+INSERTION: Prefix left view with conservative left-only swaps,2,98,20098,159,false
+SELECTION: Ideal target position chasing with incremental convergence,2,98,20098,327,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,98,20098,478,true
+BUBBLE: Local adjacent bidirectional value-based sorting,2,99,20099,720,true
+INSERTION: Prefix left view with conservative left-only swaps,2,99,20099,5,false
+SELECTION: Ideal target position chasing with incremental convergence,2,99,20099,445,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,2,99,20099,632,true
