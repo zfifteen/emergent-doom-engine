@@ -1,0 +1,688 @@
+algotype,frozen_type,frozen_count,trial,seed,steps,swaps,final_error,final_sortedness,dg_total,dg_events,max_sortedness_drop,sorted
+SELECTION: Ideal target position chasing with incremental convergence,movable,0,96,20096,84,370,0,100.000,28.000000,1,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,0,97,20097,85,365,0,100.000,25.000000,4,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,0,98,20098,82,352,0,100.000,22.000000,2,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,0,99,20099,86,480,0,100.000,0.000000,0,0.000,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,0,20000,140,441,1,97.959,23.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,1,20001,80,372,0,100.000,25.000000,3,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,2,20002,143,433,1,97.959,29.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,3,20003,138,413,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,4,20004,142,460,1,97.959,23.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,5,20005,94,412,0,100.000,27.500000,5,4.082,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,6,20006,137,388,1,97.959,25.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,7,20007,138,324,1,97.959,27.000000,7,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,8,20008,130,376,1,97.959,20.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,9,20009,134,348,1,97.959,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,10,20010,142,359,1,97.959,28.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,11,20011,86,379,0,100.000,28.000000,7,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,12,20012,131,358,1,97.959,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,13,20013,130,427,1,97.959,29.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,14,20014,135,369,1,97.959,31.000000,9,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,15,20015,123,339,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,16,20016,123,359,1,97.959,18.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,17,20017,124,346,1,97.959,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,18,20018,142,345,1,97.959,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,19,20019,138,406,1,97.959,28.000000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,20,20020,126,397,1,97.959,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,21,20021,133,340,1,97.959,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,22,20022,138,358,1,97.959,15.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,23,20023,126,334,1,97.959,28.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,24,20024,146,401,1,97.959,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,25,20025,119,339,1,97.959,23.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,26,20026,125,306,1,97.959,28.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,27,20027,124,405,1,97.959,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,28,20028,144,455,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,29,20029,81,387,0,100.000,24.000000,2,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,30,20030,140,384,1,97.959,20.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,31,20031,130,468,1,97.959,27.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,32,20032,132,411,1,97.959,27.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,33,20033,139,420,1,97.959,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,34,20034,136,379,1,97.959,24.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,35,20035,140,454,1,97.959,21.666667,3,6.122,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,36,20036,137,406,1,97.959,28.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,37,20037,126,373,1,97.959,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,38,20038,142,418,1,97.959,28.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,39,20039,139,444,1,97.959,23.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,40,20040,118,332,1,97.959,17.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,41,20041,94,332,0,100.000,28.000000,3,4.082,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,42,20042,140,398,1,97.959,20.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,43,20043,146,364,1,97.959,29.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,44,20044,120,400,1,97.959,29.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,45,20045,142,449,1,97.959,25.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,46,20046,120,331,1,97.959,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,47,20047,143,434,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,48,20048,133,439,1,97.959,29.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,49,20049,131,328,1,97.959,21.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,50,20050,131,374,1,97.959,26.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,51,20051,133,408,1,97.959,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,52,20052,134,295,1,97.959,29.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,53,20053,126,328,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,54,20054,123,327,1,97.959,26.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,55,20055,123,375,1,97.959,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,56,20056,128,320,1,97.959,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,57,20057,132,355,1,97.959,27.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,58,20058,131,374,1,97.959,14.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,59,20059,132,373,1,97.959,23.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,60,20060,136,440,1,97.959,19.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,61,20061,123,385,1,97.959,28.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,62,20062,127,319,1,97.959,25.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,63,20063,131,288,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,64,20064,145,412,1,97.959,20.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,65,20065,130,374,1,97.959,23.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,66,20066,138,417,1,97.959,21.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,67,20067,139,414,1,97.959,22.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,68,20068,120,333,1,97.959,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,69,20069,123,318,1,97.959,13.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,70,20070,131,336,1,97.959,23.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,71,20071,131,402,1,97.959,28.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,72,20072,125,334,1,97.959,27.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,73,20073,133,400,1,97.959,23.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,74,20074,127,389,1,97.959,19.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,75,20075,142,382,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,76,20076,136,352,1,97.959,27.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,77,20077,124,413,1,97.959,27.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,78,20078,142,358,1,97.959,22.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,79,20079,120,316,1,97.959,23.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,80,20080,132,448,1,97.959,27.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,81,20081,140,396,1,97.959,20.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,82,20082,139,329,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,83,20083,140,387,1,97.959,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,84,20084,122,355,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,85,20085,91,398,0,100.000,27.000000,2,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,86,20086,118,330,1,97.959,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,87,20087,132,406,1,97.959,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,88,20088,141,452,1,97.959,22.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,89,20089,137,447,1,97.959,28.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,90,20090,128,411,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,91,20091,129,415,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,92,20092,118,351,1,97.959,23.500000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,93,20093,140,382,1,97.959,28.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,94,20094,130,395,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,95,20095,134,449,1,97.959,28.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,96,20096,132,347,1,97.959,27.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,97,20097,134,381,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,98,20098,132,346,1,97.959,21.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,1,99,20099,136,469,1,97.959,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,0,20000,139,422,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,1,20001,129,369,1,97.959,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,2,20002,136,419,1,97.959,29.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,3,20003,137,402,2,95.918,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,4,20004,141,451,2,95.918,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,5,20005,144,401,1,97.959,26.500000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,6,20006,136,379,2,95.918,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,7,20007,137,306,2,95.918,25.000000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,8,20008,129,348,2,95.918,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,9,20009,133,342,2,95.918,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,10,20010,131,314,2,95.918,27.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,11,20011,136,376,2,95.918,27.000000,8,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,12,20012,133,326,2,95.918,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,13,20013,129,412,2,95.918,29.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,14,20014,134,363,2,95.918,30.000000,9,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,15,20015,124,336,2,95.918,20.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,16,20016,122,333,2,95.918,17.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,17,20017,123,329,1,97.959,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,18,20018,140,332,2,95.918,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,19,20019,128,388,2,95.918,25.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,20,20020,125,390,2,95.918,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,21,20021,128,313,2,95.918,22.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,22,20022,121,334,2,95.918,14.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,23,20023,126,333,2,95.918,28.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,24,20024,144,376,2,95.918,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,25,20025,118,323,2,95.918,22.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,26,20026,124,302,2,95.918,27.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,27,20027,123,375,2,95.918,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,28,20028,143,434,2,95.918,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,29,20029,129,368,1,97.959,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,30,20030,139,364,1,97.959,21.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,31,20031,129,420,2,95.918,26.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,32,20032,131,406,2,95.918,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,33,20033,139,415,2,95.918,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,34,20034,136,350,2,95.918,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,35,20035,139,451,2,95.918,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,36,20036,137,406,1,97.959,28.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,37,20037,126,354,2,95.918,26.000000,8,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,38,20038,141,381,2,95.918,25.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,39,20039,138,425,2,95.918,22.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,40,20040,116,313,2,95.918,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,41,20041,143,322,1,97.959,27.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,42,20042,139,394,2,95.918,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,43,20043,145,355,2,95.918,26.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,44,20044,119,377,2,95.918,28.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,45,20045,141,421,2,95.918,23.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,46,20046,120,331,1,97.959,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,47,20047,142,418,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,48,20048,133,406,2,95.918,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,49,20049,130,311,2,95.918,20.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,50,20050,130,359,2,95.918,25.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,51,20051,132,382,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,52,20052,134,311,2,95.918,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,53,20053,126,318,2,95.918,19.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,54,20054,122,310,2,95.918,26.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,55,20055,123,369,1,97.959,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,56,20056,127,306,2,95.918,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,57,20057,131,335,2,95.918,26.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,58,20058,126,359,2,95.918,23.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,59,20059,131,359,2,95.918,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,60,20060,135,420,2,95.918,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,61,20061,119,352,2,95.918,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,62,20062,126,303,2,95.918,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,63,20063,131,289,2,95.918,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,64,20064,144,398,2,95.918,20.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,65,20065,130,363,2,95.918,24.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,66,20066,137,390,2,95.918,19.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,67,20067,138,391,2,95.918,22.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,68,20068,118,332,2,95.918,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,69,20069,118,302,2,95.918,16.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,70,20070,131,311,2,95.918,21.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,71,20071,130,375,2,95.918,21.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,72,20072,123,318,2,95.918,26.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,73,20073,132,380,2,95.918,11.500000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,74,20074,126,372,2,95.918,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,75,20075,141,351,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,76,20076,135,338,2,95.918,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,77,20077,135,397,2,95.918,26.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,78,20078,141,354,2,95.918,23.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,79,20079,120,310,1,97.959,24.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,80,20080,130,417,2,95.918,24.500000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,81,20081,140,391,2,95.918,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,82,20082,138,318,2,95.918,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,83,20083,139,386,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,84,20084,126,378,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,85,20085,140,384,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,86,20086,118,303,2,95.918,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,87,20087,132,359,2,95.918,18.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,88,20088,140,447,2,95.918,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,89,20089,129,408,2,95.918,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,90,20090,127,377,2,95.918,26.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,91,20091,129,395,2,95.918,16.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,92,20092,137,330,2,95.918,21.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,93,20093,139,373,1,97.959,29.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,94,20094,130,392,2,95.918,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,95,20095,134,449,1,97.959,28.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,96,20096,131,341,1,97.959,28.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,97,20097,133,374,2,95.918,21.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,98,20098,131,327,2,95.918,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,2,99,20099,135,445,2,95.918,20.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,0,20000,137,386,3,93.878,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,1,20001,129,364,2,95.918,23.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,2,20002,140,424,3,93.878,26.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,3,20003,135,388,3,93.878,23.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,4,20004,140,446,3,93.878,23.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,5,20005,142,386,3,93.878,18.500000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,6,20006,135,380,2,95.918,21.500000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,7,20007,137,319,3,93.878,23.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,8,20008,128,351,2,95.918,21.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,9,20009,132,320,2,95.918,22.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,10,20010,130,310,3,93.878,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,11,20011,135,374,3,93.878,11.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,12,20012,133,323,3,93.878,14.333333,4,6.122,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,13,20013,128,387,3,93.878,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,14,20014,126,358,3,93.878,26.500000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,15,20015,124,330,2,95.918,19.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,16,20016,122,329,3,93.878,13.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,17,20017,122,315,3,93.878,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,18,20018,139,326,2,95.918,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,19,20019,128,377,3,93.878,24.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,20,20020,124,374,3,93.878,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,21,20021,128,312,3,93.878,25.500000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,22,20022,136,316,2,95.918,14.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,23,20023,123,303,3,93.878,27.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,24,20024,126,344,2,95.918,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,25,20025,116,277,3,93.878,24.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,26,20026,124,297,3,93.878,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,27,20027,122,349,3,93.878,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,28,20028,142,417,3,93.878,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,29,20029,128,341,2,95.918,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,30,20030,135,356,2,95.918,20.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,31,20031,125,384,3,93.878,27.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,32,20032,130,397,2,95.918,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,33,20033,128,370,2,95.918,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,34,20034,129,339,2,95.918,25.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,35,20035,138,451,2,95.918,20.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,36,20036,137,411,2,95.918,18.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,37,20037,125,339,3,93.878,24.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,38,20038,140,361,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,39,20039,135,421,1,97.959,23.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,40,20040,116,306,3,93.878,21.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,41,20041,142,305,2,95.918,26.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,42,20042,138,374,2,95.918,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,43,20043,144,334,3,93.878,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,44,20044,119,358,3,93.878,27.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,45,20045,140,402,3,93.878,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,46,20046,120,305,2,95.918,23.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,47,20047,141,408,3,93.878,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,48,20048,133,377,3,93.878,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,49,20049,129,301,3,93.878,19.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,50,20050,128,377,3,93.878,22.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,51,20051,131,366,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,52,20052,133,294,3,93.878,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,53,20053,126,302,3,93.878,19.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,54,20054,121,309,3,93.878,22.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,55,20055,123,356,2,95.918,20.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,56,20056,125,284,3,93.878,18.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,57,20057,131,312,3,93.878,25.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,58,20058,126,363,2,95.918,23.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,59,20059,130,353,3,93.878,21.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,60,20060,135,384,3,93.878,20.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,61,20061,121,344,3,93.878,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,62,20062,125,297,2,95.918,18.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,63,20063,130,270,3,93.878,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,64,20064,143,387,2,95.918,15.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,65,20065,132,376,3,93.878,21.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,66,20066,136,368,3,93.878,18.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,67,20067,138,354,3,93.878,21.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,68,20068,117,313,3,93.878,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,69,20069,117,273,2,95.918,6.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,70,20070,130,305,2,95.918,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,71,20071,130,363,3,93.878,20.500000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,72,20072,126,295,3,93.878,25.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,73,20073,132,345,3,93.878,11.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,74,20074,125,366,3,93.878,18.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,75,20075,140,338,3,93.878,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,76,20076,134,316,3,93.878,25.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,77,20077,134,378,3,93.878,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,78,20078,140,336,3,93.878,22.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,79,20079,121,290,3,93.878,22.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,80,20080,130,391,3,93.878,21.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,81,20081,139,383,2,95.918,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,82,20082,137,297,3,93.878,25.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,83,20083,138,346,3,93.878,11.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,84,20084,128,374,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,85,20085,133,340,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,86,20086,113,284,3,93.878,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,87,20087,132,359,3,93.878,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,88,20088,139,429,3,93.878,19.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,89,20089,131,424,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,90,20090,127,370,3,93.878,25.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,91,20091,128,390,3,93.878,16.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,92,20092,131,308,2,95.918,23.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,93,20093,139,365,3,93.878,25.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,94,20094,129,343,3,93.878,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,95,20095,133,437,1,97.959,28.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,96,20096,131,312,2,95.918,27.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,97,20097,132,348,3,93.878,20.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,98,20098,130,307,3,93.878,14.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,movable,3,99,20099,133,424,3,93.878,20.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,0,20000,140,441,1,97.959,23.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,1,20001,104,45,19,61.224,5.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,2,20002,79,135,22,55.102,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,3,20003,138,413,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,4,20004,100,309,12,75.510,12.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,5,20005,96,242,15,69.388,10.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,6,20006,99,50,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,7,20007,138,324,1,97.959,27.000000,7,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,8,20008,130,376,1,97.959,20.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,9,20009,134,348,1,97.959,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,10,20010,142,359,1,97.959,28.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,11,20011,86,379,0,100.000,28.000000,7,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,12,20012,131,358,1,97.959,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,13,20013,130,427,1,97.959,29.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,14,20014,135,369,1,97.959,31.000000,9,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,15,20015,123,339,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,16,20016,120,356,2,95.918,17.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,17,20017,124,346,1,97.959,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,18,20018,142,345,1,97.959,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,19,20019,103,42,22,55.102,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,20,20020,126,397,1,97.959,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,21,20021,91,31,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,22,20022,97,75,20,59.184,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,23,20023,110,199,12,75.510,17.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,24,20024,146,401,1,97.959,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,25,20025,119,339,1,97.959,23.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,26,20026,115,236,8,83.673,21.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,27,20027,124,405,1,97.959,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,28,20028,107,124,17,65.306,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,29,20029,81,387,0,100.000,24.000000,2,2.041,true
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,30,20030,140,384,1,97.959,20.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,31,20031,126,465,2,95.918,26.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,32,20032,102,70,23,53.061,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,33,20033,139,420,1,97.959,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,34,20034,136,379,1,97.959,24.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,35,20035,140,454,1,97.959,21.666667,3,6.122,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,36,20036,137,406,1,97.959,28.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,37,20037,126,373,1,97.959,25.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,38,20038,142,418,1,97.959,28.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,39,20039,139,444,1,97.959,23.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,40,20040,101,209,14,71.429,10.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,41,20041,62,45,24,51.020,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,42,20042,94,87,19,61.224,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,43,20043,146,364,1,97.959,29.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,44,20044,120,400,1,97.959,29.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,45,20045,142,449,1,97.959,25.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,46,20046,107,288,8,83.673,18.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,47,20047,143,434,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,48,20048,108,225,9,81.633,20.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,49,20049,116,182,12,75.510,12.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,50,20050,131,374,1,97.959,26.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,51,20051,92,213,15,69.388,10.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,52,20052,99,14,26,46.939,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,53,20053,126,328,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,54,20054,103,158,12,75.510,15.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,55,20055,117,344,4,91.837,18.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,56,20056,128,320,1,97.959,20.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,57,20057,124,281,4,91.837,24.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,58,20058,108,199,14,71.429,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,59,20059,132,373,1,97.959,23.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,60,20060,136,440,1,97.959,19.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,61,20061,123,385,1,97.959,28.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,62,20062,127,319,1,97.959,25.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,63,20063,131,288,1,97.959,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,64,20064,145,412,1,97.959,20.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,65,20065,130,374,1,97.959,23.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,66,20066,138,417,1,97.959,21.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,67,20067,130,318,4,91.837,19.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,68,20068,120,333,1,97.959,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,69,20069,123,318,1,97.959,13.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,70,20070,131,336,1,97.959,23.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,71,20071,115,181,13,73.469,5.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,72,20072,125,334,1,97.959,27.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,73,20073,71,108,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,74,20074,113,243,10,79.592,12.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,75,20075,107,198,12,75.510,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,76,20076,114,193,13,73.469,15.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,77,20077,118,348,8,83.673,20.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,78,20078,121,347,2,95.918,21.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,79,20079,101,226,9,81.633,15.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,80,20080,101,153,11,77.551,13.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,81,20081,140,396,1,97.959,20.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,82,20082,139,329,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,83,20083,140,387,1,97.959,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,84,20084,122,354,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,85,20085,84,38,25,48.980,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,86,20086,118,330,1,97.959,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,87,20087,132,406,1,97.959,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,88,20088,141,452,1,97.959,22.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,89,20089,137,447,1,97.959,28.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,90,20090,128,385,3,93.878,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,91,20091,129,415,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,92,20092,116,126,17,65.306,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,93,20093,140,382,1,97.959,28.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,94,20094,130,395,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,95,20095,134,449,1,97.959,28.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,96,20096,103,172,13,73.469,15.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,97,20097,134,381,1,97.959,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,98,20098,108,264,12,75.510,10.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,1,99,20099,136,469,1,97.959,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,0,20000,139,422,2,95.918,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,1,20001,99,44,19,61.224,5.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,2,20002,79,138,22,55.102,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,3,20003,137,402,2,95.918,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,4,20004,73,43,23,53.061,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,5,20005,96,239,15,69.388,10.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,6,20006,99,50,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,7,20007,137,306,2,95.918,25.000000,6,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,8,20008,102,169,12,75.510,10.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,9,20009,112,203,10,79.592,14.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,10,20010,131,314,2,95.918,27.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,11,20011,77,130,20,59.184,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,12,20012,133,326,2,95.918,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,13,20013,89,93,18,63.265,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,14,20014,83,70,21,57.143,5.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,15,20015,124,336,2,95.918,20.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,16,20016,120,330,3,93.878,16.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,17,20017,110,225,8,83.673,17.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,18,20018,140,332,2,95.918,26.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,19,20019,103,42,22,55.102,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,20,20020,125,390,2,95.918,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,21,20021,91,31,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,22,20022,97,69,20,59.184,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,23,20023,110,187,13,73.469,17.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,24,20024,144,376,2,95.918,25.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,25,20025,120,253,9,81.633,19.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,26,20026,115,240,8,83.673,21.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,27,20027,123,375,2,95.918,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,28,20028,105,98,17,65.306,7.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,29,20029,93,154,14,71.429,10.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,30,20030,115,298,6,87.755,16.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,31,20031,125,417,3,93.878,25.500000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,32,20032,102,70,23,53.061,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,33,20033,139,415,2,95.918,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,34,20034,117,210,11,77.551,15.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,35,20035,139,451,2,95.918,21.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,36,20036,113,343,9,81.633,20.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,37,20037,126,354,2,95.918,26.000000,8,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,38,20038,141,381,2,95.918,25.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,39,20039,138,425,2,95.918,22.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,40,20040,101,147,16,67.347,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,41,20041,62,45,24,51.020,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,42,20042,94,87,19,61.224,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,43,20043,99,88,21,57.143,3.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,44,20044,119,377,2,95.918,28.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,45,20045,141,421,2,95.918,23.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,46,20046,101,260,9,81.633,17.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,47,20047,105,229,17,65.306,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,48,20048,108,214,9,81.633,18.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,49,20049,115,165,13,73.469,11.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,50,20050,102,79,21,57.143,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,51,20051,92,217,16,67.347,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,52,20052,99,14,26,46.939,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,53,20053,105,28,19,61.224,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,54,20054,103,152,12,75.510,17.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,55,20055,74,69,18,63.265,2.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,56,20056,127,306,2,95.918,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,57,20057,121,263,5,89.796,23.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,58,20058,97,35,24,51.020,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,59,20059,131,359,2,95.918,22.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,60,20060,100,97,18,63.265,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,61,20061,108,107,16,67.347,12.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,62,20062,126,230,5,89.796,19.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,63,20063,80,24,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,64,20064,113,316,5,89.796,15.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,65,20065,66,67,21,57.143,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,66,20066,104,254,12,75.510,9.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,67,20067,111,140,14,71.429,10.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,68,20068,118,332,2,95.918,24.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,69,20069,118,301,2,95.918,16.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,70,20070,131,311,2,95.918,21.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,71,20071,115,180,13,73.469,5.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,72,20072,104,178,9,81.633,19.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,73,20073,64,56,24,51.020,1.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,74,20074,110,99,21,57.143,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,75,20075,107,196,12,75.510,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,76,20076,106,105,20,59.184,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,77,20077,113,333,8,83.673,20.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,78,20078,120,343,3,93.878,22.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,79,20079,94,86,19,61.224,5.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,80,20080,101,129,11,77.551,13.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,81,20081,140,391,2,95.918,24.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,82,20082,138,318,2,95.918,28.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,83,20083,110,137,16,67.347,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,84,20084,126,378,1,97.959,26.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,85,20085,84,38,25,48.980,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,86,20086,118,303,2,95.918,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,87,20087,132,359,2,95.918,18.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,88,20088,140,447,2,95.918,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,89,20089,129,408,2,95.918,27.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,90,20090,109,72,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,91,20091,129,395,2,95.918,16.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,92,20092,116,126,17,65.306,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,93,20093,101,262,10,79.592,17.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,94,20094,130,392,2,95.918,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,95,20095,51,2,24,51.020,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,96,20096,103,140,17,65.306,11.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,97,20097,133,374,2,95.918,21.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,98,20098,107,245,13,73.469,9.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,2,99,20099,104,175,12,75.510,8.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,0,20000,119,365,5,89.796,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,1,20001,98,42,19,61.224,5.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,2,20002,79,139,21,57.143,7.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,3,20003,84,115,18,63.265,7.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,4,20004,73,42,23,53.061,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,5,20005,96,239,15,69.388,10.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,6,20006,99,50,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,7,20007,137,319,3,93.878,23.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,8,20008,102,178,13,73.469,10.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,9,20009,107,100,15,69.388,8.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,10,20010,107,84,15,69.388,9.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,11,20011,77,131,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,12,20012,133,323,3,93.878,14.333333,4,6.122,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,13,20013,89,92,18,63.265,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,14,20014,83,72,23,53.061,3.500000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,15,20015,101,236,14,71.429,5.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,16,20016,91,155,17,65.306,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,17,20017,110,232,10,79.592,16.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,18,20018,139,326,2,95.918,27.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,19,20019,102,38,22,55.102,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,20,20020,105,96,19,61.224,6.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,21,20021,91,31,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,22,20022,97,69,20,59.184,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,23,20023,110,181,13,73.469,17.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,24,20024,117,269,9,81.633,18.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,25,20025,118,225,10,79.592,18.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,26,20026,93,5,24,51.020,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,27,20027,122,349,3,93.878,26.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,28,20028,105,89,18,63.265,7.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,29,20029,93,145,14,71.429,10.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,30,20030,106,271,9,81.633,13.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,31,20031,123,383,3,93.878,27.000000,5,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,32,20032,102,70,23,53.061,3.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,33,20033,128,370,2,95.918,18.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,34,20034,92,106,19,61.224,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,35,20035,112,207,8,83.673,14.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,36,20036,113,350,10,79.592,14.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,37,20037,122,293,5,89.796,22.000000,7,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,38,20038,119,207,14,71.429,13.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,39,20039,117,390,6,87.755,18.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,40,20040,102,141,17,65.306,7.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,41,20041,62,45,24,51.020,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,42,20042,94,87,19,61.224,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,43,20043,99,87,21,57.143,3.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,44,20044,101,289,11,77.551,18.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,45,20045,119,201,11,77.551,13.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,46,20046,100,234,10,79.592,15.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,47,20047,105,224,16,67.347,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,48,20048,108,206,9,81.633,18.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,49,20049,115,160,14,71.429,11.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,50,20050,102,70,20,59.184,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,51,20051,92,217,15,69.388,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,52,20052,99,14,26,46.939,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,53,20053,105,28,19,61.224,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,54,20054,103,155,12,75.510,14.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,55,20055,74,68,18,63.265,2.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,56,20056,125,284,3,93.878,18.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,57,20057,118,240,6,87.755,22.000000,4,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,58,20058,89,26,24,51.020,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,59,20059,130,353,3,93.878,21.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,60,20060,100,96,18,63.265,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,61,20061,108,109,16,67.347,12.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,62,20062,85,57,22,55.102,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,63,20063,80,24,22,55.102,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,64,20064,113,306,5,89.796,10.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,65,20065,66,67,21,57.143,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,66,20066,104,183,15,69.388,7.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,67,20067,111,135,14,71.429,10.500000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,68,20068,117,298,4,91.837,23.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,69,20069,101,134,14,71.429,2.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,70,20070,130,291,4,91.837,19.000000,3,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,71,20071,93,52,23,53.061,3.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,72,20072,109,170,11,77.551,17.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,73,20073,64,56,24,51.020,1.000000,1,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,74,20074,111,99,21,57.143,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,75,20075,107,155,15,69.388,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,76,20076,106,104,19,61.224,9.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,77,20077,113,314,9,81.633,19.000000,6,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,78,20078,109,119,14,71.429,7.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,79,20079,94,85,20,59.184,4.000000,2,4.082,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,80,20080,101,121,11,77.551,11.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,81,20081,122,356,5,89.796,21.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,82,20082,137,297,3,93.878,25.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,83,20083,110,136,17,65.306,5.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,84,20084,128,374,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,85,20085,84,33,25,48.980,1.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,86,20086,113,284,3,93.878,24.000000,4,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,87,20087,132,359,3,93.878,25.000000,5,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,88,20088,139,429,3,93.878,19.000000,3,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,89,20089,131,424,3,93.878,24.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,90,20090,109,72,20,59.184,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,91,20091,89,188,17,65.306,0.000000,0,0.000,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,92,20092,116,126,17,65.306,8.000000,2,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,93,20093,99,168,14,71.429,13.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,94,20094,129,343,3,93.878,6.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,95,20095,51,2,24,51.020,0.000000,0,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,96,20096,103,131,17,65.306,11.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,97,20097,132,348,3,93.878,20.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,98,20098,92,106,21,57.143,4.000000,1,2.041,false
+SELECTION: Ideal target position chasing with incremental convergence,immovable,3,99,20099,103,173,13,73.469,8.000000,2,2.041,false
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,0,20000,18,564,0,100.000,13.600000,3,10.204,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,1,20001,17,520,0,100.000,7.333333,1,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,2,20002,23,652,0,100.000,21.000000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,3,20003,18,566,0,100.000,14.000000,3,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,4,20004,18,555,0,100.000,10.333333,3,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,5,20005,17,542,0,100.000,17.500000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,6,20006,23,672,0,100.000,16.333333,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,7,20007,17,517,0,100.000,24.000000,5,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,8,20008,19,512,0,100.000,14.000000,4,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,9,20009,16,525,0,100.000,7.666667,1,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,10,20010,17,567,0,100.000,13.500000,3,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,11,20011,22,621,0,100.000,15.500000,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,12,20012,20,582,0,100.000,22.000000,3,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,13,20013,20,620,0,100.000,12.166667,4,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,14,20014,21,608,0,100.000,11.000000,3,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,15,20015,16,492,0,100.000,12.833333,3,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,16,20016,16,466,0,100.000,14.500000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,17,20017,17,516,0,100.000,12.000000,1,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,18,20018,16,514,0,100.000,0.000000,0,0.000,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,19,20019,22,613,0,100.000,18.666667,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,20,20020,18,579,0,100.000,7.000000,1,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,21,20021,16,508,0,100.000,25.500000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,22,20022,16,503,0,100.000,21.000000,2,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,23,20023,18,573,0,100.000,16.500000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,24,20024,17,568,0,100.000,25.333333,3,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,25,20025,20,577,0,100.000,11.833333,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,26,20026,18,515,0,100.000,12.500000,3,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,27,20027,18,577,0,100.000,15.666667,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,28,20028,21,646,0,100.000,12.833333,6,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,29,20029,20,573,0,100.000,11.750000,3,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,30,20030,17,519,0,100.000,18.666667,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,31,20031,20,598,0,100.000,19.000000,3,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,32,20032,18,550,0,100.000,16.666667,3,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,33,20033,19,567,0,100.000,21.000000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,34,20034,20,615,0,100.000,14.666667,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,35,20035,19,609,0,100.000,21.000000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,36,20036,16,537,0,100.000,23.000000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,37,20037,24,608,0,100.000,14.000000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,38,20038,21,585,0,100.000,8.000000,1,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,39,20039,18,527,0,100.000,26.250000,5,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,40,20040,19,534,0,100.000,22.000000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,41,20041,15,510,0,100.000,6.000000,1,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,42,20042,20,633,0,100.000,15.250000,4,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,43,20043,19,556,0,100.000,15.000000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,44,20044,20,622,0,100.000,21.000000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,45,20045,21,654,0,100.000,8.000000,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,46,20046,17,511,0,100.000,16.500000,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,47,20047,20,583,0,100.000,13.500000,2,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,48,20048,19,603,0,100.000,20.000000,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,49,20049,16,445,0,100.000,12.000000,1,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,50,20050,18,585,0,100.000,9.333333,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,51,20051,23,643,0,100.000,16.000000,3,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,52,20052,18,543,0,100.000,19.000000,2,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,53,20053,18,549,0,100.000,20.000000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,54,20054,20,607,0,100.000,26.000000,2,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,55,20055,19,592,0,100.000,7.666667,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,56,20056,15,446,0,100.000,7.000000,1,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,57,20057,19,581,0,100.000,25.000000,3,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,58,20058,21,613,0,100.000,13.166667,2,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,59,20059,17,520,0,100.000,11.500000,3,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,60,20060,19,631,0,100.000,23.750000,4,12.245,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,61,20061,22,616,0,100.000,21.000000,2,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,62,20062,18,577,0,100.000,19.500000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,63,20063,14,408,0,100.000,18.500000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,64,20064,18,580,0,100.000,18.800000,3,10.204,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,65,20065,20,648,0,100.000,24.500000,4,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,66,20066,17,524,0,100.000,9.000000,1,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,67,20067,18,530,0,100.000,15.833333,4,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,68,20068,18,507,0,100.000,18.000000,3,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,69,20069,18,492,0,100.000,13.333333,4,6.122,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,70,20070,19,544,0,100.000,8.500000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,71,20071,20,623,0,100.000,23.000000,3,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,72,20072,17,544,0,100.000,16.500000,2,4.082,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,73,20073,19,594,0,100.000,26.000000,3,10.204,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,74,20074,19,534,0,100.000,7.000000,2,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,75,20075,17,564,0,100.000,29.000000,4,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,76,20076,17,530,0,100.000,16.000000,1,2.041,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,77,20077,20,612,0,100.000,18.166667,4,12.245,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,78,20078,18,545,0,100.000,23.750000,6,8.163,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,79,20079,17,544,0,100.000,5.200000,1,10.204,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,80,20080,21,675,0,100.000,17.033333,4,12.245,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,81,20081,17,576,0,100.000,27.100000,5,10.204,true
+FIBONACCI: Fibonacci-distance viewing with logarithmic neighbor coverage,movable,0,82,20082,16,518,0,100.000,25.500000,3,4.082,true
