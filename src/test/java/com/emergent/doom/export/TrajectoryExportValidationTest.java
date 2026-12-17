@@ -1018,8 +1018,8 @@ class TrajectoryExportValidationTest {
                 }
             }
             
-            assertTrue(commentLines.size() >= 3,
-                "CSV should have at least 3 comment lines (# Metadata, # WARNING, # Trajectory Data)");
+            assertTrue(commentLines.size() >= 2,
+                "CSV should have at least 2 comment lines (# Metadata, # Trajectory Data)");
             
             for (String commentLine : commentLines) {
                 assertTrue(commentLine.startsWith("#"),
