@@ -140,21 +140,18 @@ See `src/test/java/com/emergent/doom/export/`:
 
 ## Implementation Notes
 
-### Comparison Count Heuristic
+### Comparison Counting
 
-⚠️ **WARNING:** The comparison count is a rough heuristic and may be inaccurate.
+`cumulative_comparisons` is the number of comparisons actually recorded by
+the probe: experiments call `Probe.recordCompareAndSwap()` per comparison
+(or `Probe.recordComparisons(n)` for a batch), each snapshot captures the
+running total, and `TrajectoryBuilder` exports it unchanged.
 
-Since `Probe` doesn't track per-snapshot comparisons, `TrajectoryBuilder` uses a heuristic:
-```
-cumulativeComparisons = cumulativeSwaps + (stepNumber + 1) * arraySize
-```
-
-This assumes `arraySize` comparisons per step, which is **not accurate** for most sorting algorithms:
-- Bubble sort performs fewer comparisons as the array becomes sorted
-- Selection sort has a specific comparison pattern that doesn't scale linearly with steps
-- The estimate becomes increasingly incorrect as steps increase
-
-**Use comparison count data with caution for metric validation.** For accurate tracking, enhance `Probe` to record actual comparison counts per snapshot.
+Snapshots recorded without counting export 0. That is a statement about
+what was recorded, not an estimate of what the algorithm did: do not cite
+comparison counts from a run that did not record them. (Before issue #182
+this column was fabricated from swaps and step number and every CSV
+carried a heuristic warning; that formula and warning are retired.)
 
 ### Chimeric Detection
 

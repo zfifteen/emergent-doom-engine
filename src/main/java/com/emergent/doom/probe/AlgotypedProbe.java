@@ -112,7 +112,8 @@ public class AlgotypedProbe extends Probe<AlgotypedCell> {
                 types.add(new Object[]{groupId, algotypeLabel, cell, isFrozen});
             }
 
-            algotypedSnapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount));
+            algotypedSnapshots.add(new StepSnapshot<>(stepNumber, values, types, localSwapCount,
+                    getCompareAndSwapCount()));
         }
     }
 

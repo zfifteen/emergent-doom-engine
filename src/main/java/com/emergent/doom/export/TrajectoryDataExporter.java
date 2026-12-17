@@ -599,9 +599,7 @@ if (!snapshots.isEmpty()) {
             writer.write("timestamp,");
             writer.write(String.valueOf(metadata.timestamp()));
             writer.newLine();
-            writer.write("# WARNING: cumulative_comparisons is a rough heuristic - use with caution");
-            writer.newLine();
-            
+
             // Step 5: Write trajectory data section header
             writer.write("# Trajectory Data");
             writer.newLine();
