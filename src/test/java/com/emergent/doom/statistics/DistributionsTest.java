@@ -68,6 +68,20 @@ public class DistributionsTest {
     }
 
     @Test
+    public void extremeSeparationKeepsRepresentablePValue() {
+        // Regression test: computing the p-value as 2 * (1 - tCdf(|t|))
+        // cancels to exactly 0.0 for strongly separated samples. Commons
+        // Math 3.6.1 returns 3.30566e-24 for this one-sample case; the
+        // lower-tail computation must stay in that range, not collapse.
+        double[] s = new double[10];
+        for (int i = 0; i < 10; i++) {
+            s[i] = 1000 + i;
+        }
+        double p = Distributions.oneSampleTTestPValue(0.0, s);
+        assertEquals(3.30566e-24, p, 3.30566e-26);
+    }
+
+    @Test
     public void pearsonMatchesReference() {
         double[] rx = {1, 2, 2, 4, 5, 6, 6, 8};
         double[] ry = {2, 1, 3, 3, 5, 4, 6, 7};
