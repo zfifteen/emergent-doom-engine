@@ -2,7 +2,10 @@
 
 Run 2026-12-17 against branch `hazard/fibonacci-algotype-integration`
 (PR #187), so FIBONACCI is included. Harness: `FrozenSweep.java` in this
-folder; raw data: `sweep-n50.csv`, `sweep-n100.csv`.
+folder. Raw data: `sweep-n50-part1..4.csv` and `sweep-n100-part1..4.csv`
+(one logical CSV each, split into parts for upload size limits; every
+part carries the header row, so concatenate the data rows of parts 1–4
+to reconstruct a full file).
 
 ## Design
 - Paired seeds: same shuffled values and same (nested) frozen positions
@@ -48,5 +51,6 @@ folder; raw data: `sweep-n50.csv`, `sweep-n100.csv`.
 
 ## Reproducing
 Compile the engine (PR #187 branch or later), then compile and run
-`FrozenSweep.java` against the built classes. It writes the two CSVs to
-the working directory. Runtime is a few minutes on one core.
+`FrozenSweep.java` against the built classes. It writes `sweep-n50.csv`
+and `sweep-n100.csv` (unsplit) to the working directory. Runtime is a
+few minutes on one core.
