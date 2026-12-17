@@ -267,7 +267,11 @@ public final class Distributions {
     }
 
     private static double twoTailedP(double t, double df) {
-        return 2.0 * (1.0 - tCdf(Math.abs(t), df));
+        // Compute from the lower tail: for strongly separated samples
+        // 1 - tCdf(|t|) cancels to exactly 0.0 while the true p-value is
+        // still representable (e.g. ~3.3e-24). tCdf(-|t|) evaluates the
+        // incomplete beta on the side where it keeps full precision.
+        return 2.0 * tCdf(-Math.abs(t), df);
     }
 
     /** One-sample t-test p-value: sample mean against mu. */
