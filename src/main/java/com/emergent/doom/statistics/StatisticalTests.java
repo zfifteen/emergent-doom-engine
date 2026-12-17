@@ -1,8 +1,6 @@
 package com.emergent.doom.statistics;
 
-import org.apache.commons.math3.distribution.NormalDistribution;
-import org.apache.commons.math3.distribution.TDistribution;
-import org.apache.commons.math3.stat.inference.TTest;
+
 
 import java.util.List;
 
@@ -26,8 +24,7 @@ import java.util.List;
  *   <li><b>Confidence Interval:</b> Range within which the true population parameter likely falls</li>
  * </ul>
  * 
- * @see org.apache.commons.math3.stat.inference.TTest
- * @see org.apache.commons.math3.distribution.NormalDistribution
+ * @see Distributions
  */
 public class StatisticalTests {
     
@@ -151,15 +148,11 @@ public class StatisticalTests {
         // This demonstrates integration with the previously implemented method
         double zScore = calculateZScore(sampleMean, populationMean, populationStdDev, sampleSize);
         
-        // 2. Create NormalDistribution(0, 1) - standard normal distribution
-        // Mean = 0, Standard Deviation = 1
-        NormalDistribution normalDist = new NormalDistribution(0, 1);
-        
-        // 3. Calculate two-tailed p-value: 2 * (1 - normalDist.cumulativeProbability(|z|))
-        // Use absolute value of Z-score for two-tailed test
-        // cumulativeProbability gives P(Z <= z), so 1 - P(Z <= |z|) gives P(Z > |z|)
-        // Multiply by 2 for both tails of the distribution
-        double pValue = 2.0 * (1.0 - normalDist.cumulativeProbability(Math.abs(zScore)));
+        // 2/3. Calculate two-tailed p-value: 2 * (1 - Phi(|z|)) using the
+        // standard normal CDF (in-repo Distributions, issue #185).
+        // Phi gives P(Z <= z), so 1 - Phi(|z|) gives P(Z > |z|);
+        // multiply by 2 for both tails of the distribution.
+        double pValue = 2.0 * (1.0 - Distributions.normalCdf(Math.abs(zScore)));
         
         // 4. Return p-value
         return pValue;
@@ -244,11 +237,8 @@ public class StatisticalTests {
         // 4. Calculate Z-statistic: Z = (mean1 - mean2) / SE
         double zStatistic = (mean1 - mean2) / pooledSE;
         
-        // 5. Create standard normal distribution
-        NormalDistribution normalDist = new NormalDistribution(0, 1);
-        
-        // 6. Calculate two-tailed p-value: 2 * (1 - normalDist.cumulativeProbability(|Z|))
-        double pValue = 2.0 * (1.0 - normalDist.cumulativeProbability(Math.abs(zStatistic)));
+        // 5/6. Calculate two-tailed p-value: 2 * (1 - Phi(|Z|))
+        double pValue = 2.0 * (1.0 - Distributions.normalCdf(Math.abs(zStatistic)));
         
         // 7. Return p-value
         return pValue;
@@ -268,7 +258,7 @@ public class StatisticalTests {
      * 
      * <p><b>Statistical Method:</b></p>
      * <ul>
-     *   <li>Uses Apache Commons Math TTest class for robust implementation</li>
+     *   <li>Uses the in-repo Distributions implementation (issue #185)</li>
      *   <li>Computes t-statistic using sample mean, std dev, and size</li>
      *   <li>Uses t-distribution with (n-1) degrees of freedom</li>
      *   <li>Returns two-tailed p-value</li>
@@ -298,7 +288,7 @@ public class StatisticalTests {
         // This method performs a one-sample t-test to determine if a sample mean
         // differs significantly from a hypothesized population mean.
         //
-        // Uses Apache Commons Math TTest for robust implementation with proper
+        // Uses the in-repo Distributions implementation with proper
         // handling of the t-distribution and degrees of freedom.
         
         // 1. Validate sample: check not null, size >= 2
@@ -310,7 +300,7 @@ public class StatisticalTests {
         }
         
         // 2. Convert List<Double> to double[] array
-        // Apache Commons Math TTest requires primitive double array
+        // The t-test helpers require primitive double arrays
         double[] sampleArray = new double[sample.size()];
         for (int i = 0; i < sample.size(); i++) {
             if (sample.get(i) == null) {
@@ -319,12 +309,8 @@ public class StatisticalTests {
             sampleArray[i] = sample.get(i);
         }
         
-        // 3. Create TTest instance
-        TTest tTest = new TTest();
-        
-        // 4. Call tTest.tTest(populationMean, sampleArray)
-        // This performs a two-tailed t-test and returns the p-value
-        double pValue = tTest.tTest(populationMean, sampleArray);
+        // 3/4. Two-tailed one-sample t-test p-value (in-repo, issue #185)
+        double pValue = Distributions.oneSampleTTestPValue(populationMean, sampleArray);
         
         // 5. Return p-value
         return pValue;
@@ -344,7 +330,7 @@ public class StatisticalTests {
      * 
      * <p><b>Statistical Method:</b></p>
      * <ul>
-     *   <li>Uses Apache Commons Math TTest for Welch's t-test (unequal variances)</li>
+     *   <li>Uses Welch's t-test (unequal variances)</li>
      *   <li>Does not assume equal variances between samples</li>
      *   <li>Adjusts degrees of freedom using Welch-Satterthwaite equation</li>
      *   <li>Returns two-tailed p-value</li>
@@ -375,7 +361,7 @@ public class StatisticalTests {
         // This method performs a two-sample unpaired t-test to determine if two
         // independent samples have significantly different means.
         //
-        // Uses Welch's t-test via Apache Commons Math which does not assume equal
+        // Uses Welch's t-test, which does not assume equal
         // variances between samples, making it more robust for real-world data.
         
         // 1. Validate both samples: check not null, size >= 2 for each
@@ -409,12 +395,10 @@ public class StatisticalTests {
             sample2Array[i] = sample2.get(i);
         }
         
-        // 3. Create TTest instance
-        TTest tTest = new TTest();
-        
-        // 4. Call tTest.tTest(sample1Array, sample2Array)
-        // This performs Welch's t-test (unequal variances) and returns two-tailed p-value
-        double pValue = tTest.tTest(sample1Array, sample2Array);
+        // 3/4. Welch's t-test (unequal variances), two-tailed p-value
+        // (in-repo Distributions, issue #185; semantics verified against
+        // Commons Math 3.6.1, whose two-sample tTest is the Welch variant)
+        double pValue = Distributions.welchTTestPValue(sample1Array, sample2Array);
         
         // 5. Return p-value
         return pValue;
@@ -436,7 +420,7 @@ public class StatisticalTests {
      * <ul>
      *   <li>Computes difference for each pair: diff[i] = sample1[i] - sample2[i]</li>
      *   <li>Performs one-sample t-test on differences against mean of zero</li>
-     *   <li>Uses Apache Commons Math TTest.pairedTTest()</li>
+     *   <li>Uses a paired t-test on the pairwise differences</li>
      *   <li>Returns two-tailed p-value</li>
      * </ul>
      * 
@@ -502,12 +486,9 @@ public class StatisticalTests {
             sample2Array[i] = sample2.get(i);
         }
         
-        // 3. Create TTest instance
-        TTest tTest = new TTest();
-        
-        // 4. Call tTest.pairedTTest(sample1Array, sample2Array)
-        // This computes differences and performs one-sample t-test on differences
-        double pValue = tTest.pairedTTest(sample1Array, sample2Array);
+        // 3/4. Paired t-test: one-sample test on the pairwise differences
+        // (in-repo Distributions, issue #185)
+        double pValue = Distributions.pairedTTestPValue(sample1Array, sample2Array);
         
         // 5. Return p-value
         return pValue;
@@ -534,7 +515,7 @@ public class StatisticalTests {
      * <p><b>Integration:</b> This is a foundational helper method called by:
      * <ul>
      *   <li>calculateStdDev() - needs mean to compute variance</li>
-     *   <li>All t-test methods indirectly via Apache Commons Math</li>
+     *   <li>All t-test methods via the in-repo Distributions class</li>
      *   <li>ExperimentResults methods for metric aggregation</li>
      * </ul>
      * Serves as the main entry point in Phase Two implementation.</p>
@@ -605,7 +586,7 @@ public class StatisticalTests {
      * <ul>
      *   <li>calculateConfidenceInterval() - needs SD for margin of error</li>
      *   <li>ExperimentResults.getStdDevMetric() - could delegate to this method</li>
-     *   <li>All statistical tests indirectly via Apache Commons Math</li>
+     *   <li>All statistical tests via the in-repo Distributions class</li>
      * </ul>
      * Serves as the main entry point in Phase Two implementation alongside calculateMean().</p>
      * 
@@ -728,12 +709,10 @@ public class StatisticalTests {
         // 4. Get degrees of freedom: df = sampleSize - 1
         int degreesOfFreedom = sampleSize - 1;
         
-        // 5. Create TDistribution with df
-        TDistribution tDist = new TDistribution(degreesOfFreedom);
-        
-        // 6. Get critical t-value: tDist.inverseCumulativeProbability(1 - alpha)
-        // This gives the t-value such that P(T <= t) = 1 - alpha
-        double criticalValue = tDist.inverseCumulativeProbability(1.0 - alpha);
+        // 5/6. Get critical t-value: the (1 - alpha) quantile of the t
+        // distribution with df degrees of freedom (in-repo, issue #185).
+        // This gives the t-value such that P(T <= t) = 1 - alpha.
+        double criticalValue = Distributions.tQuantile(1.0 - alpha, degreesOfFreedom);
         
         // 7. Calculate margin of error: ME = criticalValue * SE
         double marginOfError = criticalValue * standardError;
@@ -901,10 +880,8 @@ public class StatisticalTests {
         double[] rankX = calculateRanks(xArray);
         double[] rankY = calculateRanks(yArray);
         
-        // Calculate Pearson correlation on the ranks
-        org.apache.commons.math3.stat.correlation.PearsonsCorrelation corr = 
-            new org.apache.commons.math3.stat.correlation.PearsonsCorrelation();
-        return corr.correlation(rankX, rankY);
+        // Calculate Pearson correlation on the ranks (in-repo, issue #185)
+        return Distributions.pearsonCorrelation(rankX, rankY);
     }
     
     /**
