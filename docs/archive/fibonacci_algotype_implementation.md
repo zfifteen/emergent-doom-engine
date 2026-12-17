@@ -1,3 +1,11 @@
+> **ARCHIVED — superseded.** This is the original implementation write-up
+> from the spec-model era. Its validation figures (22–24% improvement,
+> Cohen's d > 19) were not produced by the Java engine and did not
+> reproduce when rerun (see issue #183). The live documents are the spec,
+> `docs/algotypes/fibonacci_jump_sort_spec.md` (§5.4 carries the engine
+> reproduction), and the engine integration in PR #187. Kept for history;
+> do not cite its numbers.
+
 # Implement Fibonacci Jump Sort AlgoType
 
 ## Summary
