@@ -2,6 +2,7 @@ package com.emergent.doom.factory;
 
 import com.emergent.doom.cell.AbstractSortingCell;
 import com.emergent.doom.cell.BubbleSortingCell;
+import com.emergent.doom.cell.FibonacciSortingCell;
 import com.emergent.doom.cell.InsertionSortingCell;
 import com.emergent.doom.cell.SelectionSortingCell;
 import com.emergent.doom.cell.SortingAlgotype;
@@ -149,9 +150,7 @@ public class SortingCellFactory {
             case INSERTION:
                 return new InsertionSortingCell(value, position);
             case FIBONACCI:
-                // For now, use BUBBLE behavior for FIBONACCI
-                // (Full FIBONACCI implementation would require additional cell type)
-                return new BubbleSortingCell(value, position, random);
+                return new FibonacciSortingCell(value, position);
             default:
                 throw new IllegalArgumentException("Unknown algotype: " + algotype);
         }
